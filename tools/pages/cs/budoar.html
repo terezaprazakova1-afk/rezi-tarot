@@ -1,0 +1,50 @@
+<section class="n-hero" id="top">
+<div class="n-hero__text">
+<p class="n-kicker n-up">Budoár · otevíráme brzy</p>
+<h1 class="n-display n-up">The Boudoir.<br><em>Chystám ho pro tebe.</em></h1>
+<p class="n-lead n-up2">Kouzla, která se dají sníst, rituály do vany a drobnosti s kouzlem, vybrané mnou. Dveře se otevřou brzy. Zapiš se na guest list a budeš uvnitř první.</p>
+<div class="n-actions n-up3"><a class="n-pill n-pill--lg" href="#waitlist">Na guest list</a><a class="n-cta" href="#shelf">Co chystám</a></div>
+<p class="n-small n-up3">První objednávky dostanou malý dárek navíc.</p>
+</div>
+<div class="n-hero__media n-up">
+<img src="/images/g9-1100.webp" srcset="/images/g9-700.webp 700w, /images/g9-1100.webp 1100w" sizes="(max-width:860px) 92vw, 430px" width="1100" height="1650" alt="Rezi kráčí mezi stromy v lehkých letních šatech" fetchpriority="high" decoding="async">
+</div>
+</section>
+
+<section class="n-sec n-cream" id="shelf" aria-labelledby="shelf-h">
+<div class="n-wrap n-wrap--wide n-stack n-stack--lg">
+<div class="n-stack">
+<p class="n-kicker"><span class="n-kicker__num">01</span>Na poličce</p>
+<h2 class="n-h2" id="shelf-h">Co <em>chystám.</em></h2>
+</div>
+<div class="n-shelf">
+<figure><img src="/images/nightout/kitchen-witch.webp" width="800" height="600" alt="Čaj Make a Wish přelévaný přes mosazné sítko" loading="lazy" decoding="async"><figcaption><span>Kitchen Witch</span><em>Kouzla, která se dají sníst.</em></figcaption></figure>
+<figure><img src="/images/nightout/self-care.webp" width="800" height="1000" alt="Rezi ve zlatém světle se zavřenýma očima a rukama ve vlasech" loading="lazy" decoding="async"><figcaption><span>Self-Care Rituals</span><em>Vana, svíčka, hranice.</em></figcaption></figure>
+<figure><img src="/images/nightout/witchy-things.webp" width="800" height="600" alt="Dřevěná krabička s krystaly a ametystovým přívěskem" loading="lazy" decoding="async"><figcaption><span>Witchy Things</span><em>Drobnosti s kouzlem.</em></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="n-sec n-night" id="waitlist" aria-label="Guest list">
+<div class="n-wrap n-wrap--wide n-stack n-stack--lg n-waitlist">
+<p class="n-kicker"><span class="n-kicker__num">02</span>Guest list</p>
+<form id="boudoir-form" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:18px;max-width:640px">
+<label for="n-email-cz" style="flex:1 1 100%;font-family:'Gloock',Georgia,serif;font-size:30px">Zapiš se na <span style="font-style:italic;color:#e9b8a6">guest list.</span></label>
+<input required id="n-email-cz" class="n-fieldd" type="email" placeholder="tvuj@email.cz" style="flex:1 1 260px;width:auto;min-width:0">
+<button class="n-cta" type="submit" style="border:0;background:transparent;cursor:pointer;color:#e9b8a6;padding:0;font-family:'IBM Plex Sans',sans-serif">Chci dovnitř první <span aria-hidden="true" style="display:inline-block;width:48px;height:1px;background:#e9b8a6"></span></button>
+<p style="flex:1 1 100%;margin:2px 0 0;font-size:13px;color:rgba(246,238,227,.55)">První objednávky dostanou malý dárek navíc.</p>
+</form>
+</div>
+</section>
+
+<script>
+(function(){
+var ML='https://assets.mailerlite.com/jsonp/2835911/forms/';
+function send(form,id,data,ok,fallback){var fd=new FormData();for(var k in data)fd.append('fields['+k+']',data[k]);fd.append('ml-submit','1');fd.append('anticsrf','true');
+var b=form.querySelector('button');if(b){b.disabled=true;b.style.opacity='.5';}
+fetch(ML+id+'/subscribe',{method:'POST',body:fd}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){form.innerHTML='<p style="margin:0;font-family:Gloock,Georgia,serif;font-size:clamp(26px,3vw,40px);line-height:1.15;grid-column:1/-1">'+ok+'</p>';}else{throw 0;}}).catch(function(){if(b){b.disabled=false;b.style.opacity='';}location.href=fallback();});}
+var bf=document.getElementById('boudoir-form');
+if(bf){bf.addEventListener('submit',function(e){e.preventDefault();var v=bf.querySelector('input').value;
+send(bf,'205585970881365418',{email:v,site_language:'cs'},'Jsi na guest listu. <em style="color:#e9b8a6">Uvidíme se uvnitř.</em>',function(){return 'mailto:rezitarot@gmail.com?subject='+encodeURIComponent('The Boudoir – chci dovnitř první')+'&body='+encodeURIComponent('Ahoj Rezi, chci do The Boudoir mezi prvními. Můj e-mail: '+v);});});}
+})();
+</script>

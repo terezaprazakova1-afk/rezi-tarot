@@ -1,0 +1,50 @@
+<section class="n-hero" id="top">
+<div class="n-hero__text">
+<p class="n-kicker n-up">The Boudoir · doors open soon</p>
+<h1 class="n-display n-up">The Boudoir.<br><em>Almost ready for you.</em></h1>
+<p class="n-lead n-up2">Spells you can eat, rituals for the bath and pretty little tools, picked by me. The doors open soon. Leave your name at the door and you’re in first.</p>
+<div class="n-actions n-up3"><a class="n-pill n-pill--lg" href="#waitlist">Join the waitlist</a><a class="n-cta" href="#shelf">What’s coming</a></div>
+<p class="n-small n-up3">First orders come with a little gift.</p>
+</div>
+<div class="n-hero__media n-up">
+<img src="/images/g9-1100.webp" srcset="/images/g9-700.webp 700w, /images/g9-1100.webp 1100w" sizes="(max-width:860px) 92vw, 430px" width="1100" height="1650" alt="Rezi walking between trees in a light summer dress" fetchpriority="high" decoding="async">
+</div>
+</section>
+
+<section class="n-sec n-cream" id="shelf" aria-labelledby="shelf-h">
+<div class="n-wrap n-wrap--wide n-stack n-stack--lg">
+<div class="n-stack">
+<p class="n-kicker"><span class="n-kicker__num">01</span>On the shelf</p>
+<h2 class="n-h2" id="shelf-h">What’s <em>coming.</em></h2>
+</div>
+<div class="n-shelf">
+<figure><img src="/images/nightout/kitchen-witch.webp" width="800" height="600" alt="Make a Wish tea poured through a brass strainer" loading="lazy" decoding="async"><figcaption><span>Kitchen Witch</span><em>Spells you can eat.</em></figcaption></figure>
+<figure><img src="/images/nightout/self-care.webp" width="800" height="1000" alt="Rezi in golden light, eyes closed, hands in her hair" loading="lazy" decoding="async"><figcaption><span>Self-Care Rituals</span><em>Bath, candle, boundaries.</em></figcaption></figure>
+<figure><img src="/images/nightout/witchy-things.webp" width="800" height="600" alt="Wooden box with crystals and an amethyst pendant" loading="lazy" decoding="async"><figcaption><span>Witchy Things</span><em>Pretty little tools.</em></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="n-sec n-night" id="waitlist" aria-label="Waitlist">
+<div class="n-wrap n-wrap--wide n-stack n-stack--lg n-waitlist">
+<p class="n-kicker"><span class="n-kicker__num">02</span>The guest list</p>
+<form id="boudoir-form" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:18px;max-width:640px">
+<label for="n-email" style="flex:1 1 100%;font-family:'Gloock',Georgia,serif;font-size:30px">Leave your name at <span style="font-style:italic;color:#e9b8a6">the door.</span></label>
+<input required id="n-email" class="n-fieldd" type="email" placeholder="your@email.com" style="flex:1 1 260px;width:auto;min-width:0">
+<button class="n-cta" type="submit" style="border:0;background:transparent;cursor:pointer;color:#e9b8a6;padding:0;font-family:'IBM Plex Sans',sans-serif">Let me in first <span aria-hidden="true" style="display:inline-block;width:48px;height:1px;background:#e9b8a6"></span></button>
+<p style="flex:1 1 100%;margin:2px 0 0;font-size:13px;color:rgba(246,238,227,.55)">First orders come with a little gift.</p>
+</form>
+</div>
+</section>
+
+<script>
+(function(){
+var ML='https://assets.mailerlite.com/jsonp/2835911/forms/';
+function send(form,id,data,ok,fallback){var fd=new FormData();for(var k in data)fd.append('fields['+k+']',data[k]);fd.append('ml-submit','1');fd.append('anticsrf','true');
+var b=form.querySelector('button');if(b){b.disabled=true;b.style.opacity='.5';}
+fetch(ML+id+'/subscribe',{method:'POST',body:fd}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){form.innerHTML='<p style="margin:0;font-family:Gloock,Georgia,serif;font-size:clamp(26px,3vw,40px);line-height:1.15;grid-column:1/-1">'+ok+'</p>';}else{throw 0;}}).catch(function(){if(b){b.disabled=false;b.style.opacity='';}location.href=fallback();});}
+var bf=document.getElementById('boudoir-form');
+if(bf){bf.addEventListener('submit',function(e){e.preventDefault();var v=bf.querySelector('input').value;
+send(bf,'205585970881365418',{email:v,site_language:'en'},'You&#39;re on the list. <em style="color:#e9b8a6">See you inside.</em>',function(){return 'mailto:rezitarot@gmail.com?subject='+encodeURIComponent('The Boudoir – let me in first')+'&body='+encodeURIComponent('Hi Rezi, please let me into The Boudoir first. My email: '+v);});});}
+})();
+</script>

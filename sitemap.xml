@@ -126,4 +126,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://rezitarot.com/boudoir/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rezitarot.com/boudoir/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://rezitarot.com/cs/budoar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rezitarot.com/boudoir/" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rezitarot.com/cs/budoar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rezitarot.com/boudoir/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://rezitarot.com/cs/budoar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rezitarot.com/boudoir/" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rezitarot.com/workshops/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rezitarot.com/workshops/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://rezitarot.com/cs/workshopy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rezitarot.com/workshops/" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rezitarot.com/cs/workshopy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rezitarot.com/workshops/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://rezitarot.com/cs/workshopy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rezitarot.com/workshops/" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
