@@ -383,13 +383,17 @@ var b=document.getElementById('n-burger'),m=document.getElementById('n-menu');
 if(b&&m){b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});
 m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.hidden=true;b.setAttribute('aria-expanded','false');});});}
 var L=["Date", "Place", "Guests", "Dress code", "Ideas", "Email"];
+var ML='https://assets.mailerlite.com/jsonp/2835911/forms/';
+function send(form,id,data,ok,fallback){var fd=new FormData();for(var k in data)fd.append('fields['+k+']',data[k]);fd.append('ml-submit','1');fd.append('anticsrf','true');
+var b=form.querySelector('button');if(b){b.disabled=true;b.style.opacity='.5';}
+fetch(ML+id+'/subscribe',{method:'POST',body:fd}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){form.innerHTML='<p style="margin:0;font-family:Gloock,Georgia,serif;font-size:clamp(26px,3vw,40px);line-height:1.15;grid-column:1/-1">'+ok+'</p>';}else{throw 0;}}).catch(function(){if(b){b.disabled=false;b.style.opacity='';}location.href=fallback();});}
 var ef=document.getElementById('event-form');
-if(ef){ef.addEventListener('submit',function(e){e.preventDefault();var f=ef.querySelectorAll('input,textarea'),t=[];
-for(var i=0;i<f.length;i++){if(f[i].value)t.push(L[i]+': '+f[i].value);}
-location.href='mailto:rezitarot@gmail.com?subject='+encodeURIComponent('Event inquiry')+'&body='+encodeURIComponent(t.join('\n'));});}
+if(ef){ef.querySelector('input[type=email]').required=true;ef.addEventListener('submit',function(e){e.preventDefault();var f=ef.querySelectorAll('input,textarea'),K=['event_date','event_place','event_guests','event_dress_code','event_ideas','email'],d={site_language:'en'},t=[];
+for(var i=0;i<f.length;i++){d[K[i]]=f[i].value;if(f[i].value)t.push(L[i]+': '+f[i].value);}
+send(ef,'205585971444450991',d,'Got it. I&#39;ll be in touch soon, <em style="color:#6b0f1a">xx</em>',function(){return 'mailto:rezitarot@gmail.com?subject='+encodeURIComponent('Event inquiry')+'&body='+encodeURIComponent(t.join('\n'));});});}
 var bf=document.getElementById('boudoir-form');
 if(bf){bf.addEventListener('submit',function(e){e.preventDefault();var v=bf.querySelector('input').value;
-location.href='mailto:rezitarot@gmail.com?subject='+encodeURIComponent('The Boudoir – let me in first')+'&body='+encodeURIComponent('Hi Rezi, please let me into The Boudoir first. My email: '+v);});}
+send(bf,'205585970881365418',{email:v,site_language:'en'},'You&#39;re on the list. <em style="color:#e9b8a6">See you inside.</em>',function(){return 'mailto:rezitarot@gmail.com?subject='+encodeURIComponent('The Boudoir – let me in first')+'&body='+encodeURIComponent('Hi Rezi, please let me into The Boudoir first. My email: '+v);});});}
 })();
 </script>
 </body>
