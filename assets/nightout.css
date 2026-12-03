@@ -89,8 +89,8 @@ section[id],article[id],header[id]{scroll-margin-top:84px}
 .n-prose p{margin:0 0 1.15em}
 .n-prose p:last-child{margin-bottom:0}
 .n-prose b,.n-prose strong,.n-text b,.n-text strong{font-weight:500;color:var(--fg)}
-.n-prose a,.n-lead a,.n-text a,.n-small a,.n-faq p a,.n-article p a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .25s ease}
-.n-prose a:hover,.n-lead a:hover,.n-text a:hover,.n-small a:hover,.n-faq p a:hover,.n-article p a:hover{color:var(--fg)}
+.n-prose a,.n-lead a,.n-text a,.n-small a,.n-faq p a,.n-article p a,.n-defs dd a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .25s ease}
+.n-prose a:hover,.n-lead a:hover,.n-text a:hover,.n-small a:hover,.n-faq p a:hover,.n-article p a:hover,.n-defs dd a:hover{color:var(--fg)}
 .n-aside{margin:0;max-width:30em;font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.8vw,24px);line-height:1.45;color:var(--accent)}
 .n-small{margin:0;font-size:14px;line-height:1.7;color:var(--muted)}
 .n-meta{margin:0;font-size:11px;letter-spacing:.24em;text-transform:uppercase;line-height:1.8;color:var(--muted)}
