@@ -1,17 +1,53 @@
 User-agent: *
 Allow: /
 
-# AI crawlers explicitly welcome
+# AI search and AI assistants are welcome: they are how people now find
+# "kartářka Praha" / "tarot reader in Prague". Answer-engine crawlers and
+# user-triggered fetchers need access for the site to be cited.
+# Plain-text summary for language models: https://rezitarot.com/llms.txt
+# (full version with FAQs: https://rezitarot.com/llms-full.txt)
+
+# OpenAI: ChatGPT search index, user-triggered browsing, training
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: GPTBot
+Allow: /
+
+# Anthropic: Claude search, user-triggered fetches, training
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
+# Perplexity: index and user-triggered fetches
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Microsoft Bing (also feeds Copilot and ChatGPT search)
+User-agent: Bingbot
+Allow: /
+
+# Google Gemini / AI training control token (Google Search itself uses Googlebot)
 User-agent: Google-Extended
 Allow: /
 
-User-agent: PerplexityBot
+# Apple Intelligence / Siri training control token (Apple search uses Applebot)
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl: open web corpus many AI models are built from
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://rezitarot.com/sitemap.xml
