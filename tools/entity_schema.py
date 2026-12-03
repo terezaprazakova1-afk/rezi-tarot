@@ -47,7 +47,7 @@ AREA = [{"@type": "City", "name": "Prague"}, "Worldwide"]
 
 CORE = {
     "name": "Rezi Tarot",
-    "alternateName": ["Rezi in heels", "Psychic Rezi Prague"],
+    "alternateName": ["Rezi in heels", "Rezi Tarot - Psychic Prague"],
     "slogan": "Tarot, in heels.",
     "url": SITE,
     "logo": SITE + "brand/rt-logo-ig-vino-krem.png",
@@ -74,7 +74,6 @@ DESCRIPTION = {
 PERSON = {
     "en": {
         "name": "Rezi",
-        "alternateName": "Tereza",
         "jobTitle": "Tarot Reader & Psychic",
         "description": "Prague tarot and oracle reader since 2005. Tarot, in heels: private video readings, Tête-à-Tête sessions at café Alchymist and readings for events, in English and Czech. Works with tarot, oracle cards, runes and an old Slavic method of divination she came across by chance.",
         "url": SITE + "about/",
@@ -82,7 +81,6 @@ PERSON = {
     },
     "cs": {
         "name": "Rezi",
-        "alternateName": "Tereza",
         "jobTitle": "Kartářka a věštkyně",
         "description": "Rezi je pražská kartářka, která vykládá tarot a orákulum od roku 2005. Online video výklady, tête-à-tête v Praze a eventy, česky i anglicky. Pracuje také se starou slovanskou věšteckou metodou, ke které se dostala náhodou.",
         "url": SITE + "cs/o-mne/",
