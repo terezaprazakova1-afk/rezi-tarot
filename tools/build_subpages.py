@@ -119,7 +119,7 @@ PAGES = [
         primary=("Book a Tête-à-Tête", WA["en_tete"]), secondary=("Or read online", "/online-tarot-reading/"))),
     dict(out="events/index.html", lang="en", nav="events", frag="en/events.html", cta=dict(
         kicker="Your move", title="Tell me about <em>your night.</em>",
-        text="Email for events, WhatsApp for readings and rituals. Send me the date, the place and the vibe, and I’ll tell you straight what’s free.",
+        text="Email or WhatsApp, whichever is quicker for you. Send me the date, the place and the vibe, and I’ll tell you straight what’s free.",
         primary=("Book Rezi for your event", MAIL_EVENT["en"]), secondary=("Quick question? WhatsApp", WA["en_event"]))),
     dict(out="tarot-rituals/index.html", lang="en", nav="rituals", frag="en/rituals.html", cta=dict(
         kicker="Your move", title="What are you <em>marking?</em>",
