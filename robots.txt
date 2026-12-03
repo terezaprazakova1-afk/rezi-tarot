@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
 
 # AI search and AI assistants are welcome: they are how people now find
 # "kartářka Praha" / "tarot reader in Prague". Answer-engine crawlers and
@@ -10,44 +11,56 @@ Allow: /
 # OpenAI: ChatGPT search index, user-triggered browsing, training
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /tools/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /tools/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /tools/
 
 # Anthropic: Claude search, user-triggered fetches, training
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /tools/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /tools/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /tools/
 
 # Perplexity: index and user-triggered fetches
 User-agent: PerplexityBot
 Allow: /
+Disallow: /tools/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /tools/
 
 # Microsoft Bing (also feeds Copilot and ChatGPT search)
 User-agent: Bingbot
 Allow: /
+Disallow: /tools/
 
 # Google Gemini / AI training control token (Google Search itself uses Googlebot)
 User-agent: Google-Extended
 Allow: /
+Disallow: /tools/
 
 # Apple Intelligence / Siri training control token (Apple search uses Applebot)
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /tools/
 
 # Common Crawl: open web corpus many AI models are built from
 User-agent: CCBot
 Allow: /
+Disallow: /tools/
 
 Sitemap: https://rezitarot.com/sitemap.xml

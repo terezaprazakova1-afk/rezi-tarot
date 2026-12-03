@@ -8,8 +8,8 @@ in the JSON-LD of every page.
 
 What it does to a page <head>:
 * every full business node (not a bare {"@id": ...} reference) gets the shared
-  CORE fields; its address, areaServed, description, aggregateRating and
-  review are left exactly as they are on the page;
+  CORE fields; its address, areaServed and description are left exactly as
+  they are on the page (aggregateRating/review are dropped: self-serving);
 * a page with no business node gets one (address/areaServed copied verbatim
   from the homepage node, so the Google Business Profile data never drifts);
 * the Person node (AboutPage.mainEntity, or the homepage graph) is rebuilt
@@ -67,8 +67,8 @@ CORE = {
 }
 
 DESCRIPTION = {
-    "en": "Tarot, in heels. Rezi reads tarot and oracle cards in Prague since 2005: private video readings from €12, a Tête-à-Tête at café Alchymist, and the reading table for your event. English and Czech.",
-    "cs": "Tarot v heels. Rezi vykládá tarot a orákulum v Praze od roku 2005: soukromé video výklady od 290 Kč, tête-à-tête v kavárně Alchymist a stůl s kartami na tvůj event. Česky i anglicky.",
+    "en": "Tarot, in heels. Rezi reads tarot and oracle cards in Prague since 2005: online readings from €12 (private video readings €40), a Tête-à-Tête at café Alchymist, and the reading table for your event. English and Czech.",
+    "cs": "Tarot v heels. Rezi vykládá tarot a orákulum v Praze od roku 2005: výklady online od 290 Kč (soukromé video 990 Kč), tête-à-tête v kavárně Alchymist a stůl s kartami na tvůj event. Česky i anglicky.",
 }
 
 PERSON = {
@@ -76,7 +76,7 @@ PERSON = {
         "name": "Rezi",
         "alternateName": "Tereza",
         "jobTitle": "Tarot Reader & Psychic",
-        "description": "Prague tarot and oracle reader since 2005. Tarot, in heels: private video readings, Tête-à-Tête sessions at café Alchymist and readings for events, in English and Czech. Works with tarot, oracle cards, runes and an old Slavic method of divination she came across by chance and has practised ever since.",
+        "description": "Prague tarot and oracle reader since 2005. Tarot, in heels: private video readings, Tête-à-Tête sessions at café Alchymist and readings for events, in English and Czech. Works with tarot, oracle cards, runes and an old Slavic method of divination she came across by chance.",
         "url": SITE + "about/",
         "knowsAbout": ["Tarot", "Cartomancy", "Oracle cards", "Runes", "Slavic divination", "Rituals", "Psychic readings"],
     },
@@ -160,9 +160,9 @@ def business(existing, lang, home):
         node["makesOffer"] = offers(lang)
     elif "makesOffer" in existing:
         node["makesOffer"] = existing["makesOffer"]
-    for k in ("aggregateRating", "review"):
-        if k in existing:
-            node[k] = existing[k]
+    # aggregateRating / review are deliberately NOT carried over: reviews of
+    # the business on its own site are "self-serving" for Google and the
+    # quotes come from Google Maps. The reviews stay visible on the pages.
     return node
 
 

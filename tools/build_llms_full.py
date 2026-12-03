@@ -11,7 +11,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from faq_schema import text, visible_faq  # noqa: E402
+from faq_schema import FAQ_RE, text  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://rezitarot.com"
@@ -31,6 +31,19 @@ PAGES = [
 ]
 DEFS_RE = re.compile(r'<dl class="n-defs">(.*?)</dl>', re.S)
 DEF_RE = re.compile(r"<dt>(.*?)</dt><dd>(.*?)</dd>", re.S)
+A_RE = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S)
+
+
+def md_links(fragment, page_url):
+    """Plain text like faq_schema.text(), but links kept as [text](absolute url)."""
+    def link(m):
+        href, label = m.group(1), text(m.group(2))
+        if href.startswith("#"):
+            href = SITE + page_url + href
+        elif href.startswith("/"):
+            href = SITE + href
+        return f"[{label}]({href})"
+    return text(A_RE.sub(link, fragment))
 
 
 def main():
@@ -46,7 +59,7 @@ def main():
             m = DEFS_RE.search(body)
             if m:
                 facts = [(text(a), text(b)) for a, b in DEF_RE.findall(m.group(1))]
-        faq = visible_faq(body)
+        faq = [(text(q), md_links(a, url)) for q, a in FAQ_RE.findall(body)]
         if not facts and not faq:
             continue
         out += ["", f"## {title}", "", f"Source: {SITE}{url}", ""]
