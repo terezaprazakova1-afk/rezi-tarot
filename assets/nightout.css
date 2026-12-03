@@ -349,3 +349,14 @@ section[id],article[id],header[id]{scroll-margin-top:84px}
   .n-up,.n-up2,.n-up3,.n-zoom,.n-menu{animation:none}
   .n-offer,.n-post,.n-contacts a,.n-cta{transition:none}
 }
+
+.n-more{margin-top:16px;border-top:1px solid var(--line, rgba(13,6,7,.15))}
+.n-more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.n-more summary::-webkit-details-marker{display:none}
+.n-more summary::after{content:'+';font-size:18px;letter-spacing:0;transition:transform .25s ease}
+.n-more[open] summary::after{transform:rotate(45deg)}
+.n-more summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.n-more__body{padding:4px 0 8px;font-size:14px;line-height:1.7;color:var(--muted)}
+.n-more__body ul{margin:6px 0 12px;padding-left:18px}
+.n-more__body p{margin:0 0 6px}
+.n-more__label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
