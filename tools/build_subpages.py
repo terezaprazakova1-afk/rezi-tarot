@@ -35,6 +35,8 @@ WA = {
     "en_tete": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20I%27d%20like%20a%20T%C3%AAte-%C3%A0-T%C3%AAte",
     "en_ritual": "https://wa.me/420737079739?text=Hi%20Rezi%21%20I%27d%20like%20to%20book%20a%20tarot%20ritual.%20When%20are%20you%20available%3F",
     "cs": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20v%C3%BDklad",
+    "en_cards": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20I%27d%20love%20a%20Czech%20card%20reading",
+    "cs_mariasky": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20v%C3%BDklad%20z%20mari%C3%A1%C5%A1ek",
     "cs_tete": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20T%C3%AAte-%C3%A0-t%C3%AAte",
     "cs_ritual": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20tarotov%C3%BD%20ritu%C3%A1l",
     "en_event": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20we%27d%20love%20you%20at%20our%20event.%20Date%3A%20",
@@ -68,6 +70,7 @@ FOOTER_NAV = {
     "en": [
         ("readings", "Online readings", "/online-tarot-reading/"),
         ("tete", "Tarot in Prague", "/tarot-reading-prague/"),
+        ("fortune", "Fortune teller in Prague", "/fortune-teller-prague/"),
         ("events", "Events", "/events/"),
         ("boudoir", "The Boudoir", "/boudoir/"),
         ("workshops", "Workshops", "/workshops/"),
@@ -78,6 +81,7 @@ FOOTER_NAV = {
     "cs": [
         ("readings", "Výklad online", "/cs/vyklad-karet-online/"),
         ("tete", "Výklad v Praze", "/cs/vyklad-karet-praha/"),
+        ("fortune", "Vědma a mariášky", "/cs/vedma-praha/"),
         ("events", "Eventy", "/cs/vestkyne-na-akce/"),
         ("boudoir", "Budoár", "/cs/budoar/"),
         ("workshops", "Workshopy", "/cs/workshopy/"),
@@ -87,7 +91,7 @@ FOOTER_NAV = {
     ],
 }
 # which header item lights up for pages that are not themselves in the header
-NAV_PARENT = {"rituals": "workshops", "tete": "readings"}
+NAV_PARENT = {"rituals": "workshops", "tete": "readings", "fortune": "readings"}
 UI = {
     "en": dict(home="/", book="Book", book_long="Book a reading", book_href="/#table",
                skip="Skip to content", main_label="Main", mobile_label="Mobile",
@@ -170,6 +174,14 @@ PAGES = [
         kicker="Ten první už na Valentýna", title="Zapiš se <em>na waitlist.</em>",
         text="Detaily brzy. Napiš mi na WhatsApp a dozvíš se mezi prvními, kdy a kde to bude.",
         primary=("Zapiš mě na waitlist", "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20zapi%C5%A1%20m%C4%9B%20na%20High%20Heels%20Oracle"), secondary=("Tarotové rituály", "/cs/tarotove-ritualy/"))),
+    dict(out="fortune-teller-prague/index.html", lang="en", nav="fortune", frag="en/fortune-teller.html", cta=dict(
+        kicker="Your move", title="Let the cards <em>speak.</em>",
+        text="Message me on WhatsApp: mariášky, tarot or runes, online or at my table in Prague. English or Czech.",
+        primary=("Book a Czech card reading", WA["en_cards"]), secondary=("See every reading", "/#table"))),
+    dict(out="cs/vedma-praha/index.html", lang="cs", nav="fortune", frag="cs/vedma.html", cta=dict(
+        kicker="Začni", title="Nech karty <em>mluvit.</em>",
+        text="Napiš mi na WhatsApp: mariášky, tarot, nebo runy, online, nebo u mého stolu v Praze. Česky i anglicky.",
+        primary=("Chci výklad z mariášek", WA["cs_mariasky"]), secondary=("Celé menu výkladů", "/cs/#table"))),
 ]
 
 NIGHTOUT_CSS = '<link rel="stylesheet" href="/assets/nightout.css">'

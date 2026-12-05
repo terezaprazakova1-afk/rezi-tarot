@@ -22,11 +22,13 @@ PAGES = [
     ("index.html", "/", "Homepage (English)"),
     ("online-tarot-reading/index.html", "/online-tarot-reading/", "Online tarot reading"),
     ("tarot-reading-prague/index.html", "/tarot-reading-prague/", "Tarot reading in Prague"),
+    ("fortune-teller-prague/index.html", "/fortune-teller-prague/", "Fortune teller in Prague: Czech cards, tarot and runes"),
     ("events/index.html", "/events/", "Tarot reader for events"),
     ("cs/o-mne/index.html", "/cs/o-mne/", "O mně"),
     ("cs/index.html", "/cs/", "Úvod (česky)"),
     ("cs/vyklad-karet-online/index.html", "/cs/vyklad-karet-online/", "Výklad karet online"),
     ("cs/vyklad-karet-praha/index.html", "/cs/vyklad-karet-praha/", "Kartářka Praha, výklad karet osobně"),
+    ("cs/vedma-praha/index.html", "/cs/vedma-praha/", "Vědma Praha: mariášky, tarot a runy"),
     ("cs/vestkyne-na-akce/index.html", "/cs/vestkyne-na-akce/", "Kartářka a věštkyně na akce"),
 ]
 DEFS_RE = re.compile(r'<dl class="n-defs">(.*?)</dl>', re.S)
