@@ -119,7 +119,7 @@ PAGES = [
         text="Tell me what’s on your mind and I’ll record a private video reading just for you. Pay by QR code or PayPal. Gift vouchers for every reading.",
         primary=("Book via WhatsApp", WA["en_online"]), secondary=("See every reading", "/#table"))),
     dict(out="tarot-reading-prague/index.html", lang="en", nav="tete", frag="en/prague.html", cta=dict(
-        kicker="Only a few evenings a month", title="Pull up <em>a chair.</em>",
+        kicker="Lunchtime or evening, a few spots a month", title="Pull up <em>a chair.</em>",
         text="Send me your Prague dates on WhatsApp and I’ll confirm personally. English or Czech, tarot or oracle, your questions or none at all.",
         primary=("Book a Tête-à-Tête", WA["en_tete"]), secondary=("Or read online", "/online-tarot-reading/"))),
     dict(out="events/index.html", lang="en", nav="events", frag="en/events.html", cta=dict(
@@ -143,7 +143,7 @@ PAGES = [
         text="Napiš mi, co se děje, a já ti natočím soukromé video jen pro tebe. Zaplatíš QR kódem, nebo PayPalem. Ke každému výkladu i dárkový poukaz.",
         primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Celé menu výkladů", "/cs/#table"))),
     dict(out="cs/vyklad-karet-praha/index.html", lang="cs", nav="tete", frag="cs/praha.html", cta=dict(
-        kicker="Jen pár večerů v měsíci", title="Přisedni si <em>ke stolu.</em>",
+        kicker="Přes oběd i večer, jen pár termínů", title="Přisedni si <em>ke stolu.</em>",
         text="Napiš mi na WhatsApp, kdy se ti to hodí, a termín ti potvrdím osobně. Česky, nebo anglicky. Tarot, nebo orákulum.",
         primary=("Chci tête-à-tête", WA["cs_tete"]), secondary=("Radši online", "/cs/vyklad-karet-online/"))),
     dict(out="cs/vestkyne-na-akce/index.html", lang="cs", nav="events", frag="cs/akce.html", cta=dict(
