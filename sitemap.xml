@@ -162,4 +162,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://rezitarot.com/fortune-teller-prague/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rezitarot.com/fortune-teller-prague/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://rezitarot.com/cs/vedma-praha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rezitarot.com/fortune-teller-prague/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rezitarot.com/cs/vedma-praha/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rezitarot.com/fortune-teller-prague/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://rezitarot.com/cs/vedma-praha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rezitarot.com/fortune-teller-prague/" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
