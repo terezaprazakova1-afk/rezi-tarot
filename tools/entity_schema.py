@@ -62,7 +62,7 @@ CORE = {
     "knowsAbout": ["Tarot reading", "Oracle cards", "Cartomancy", "Runes",
                    "Tarot readings for events", "Tarot rituals",
                    "Fortune telling", "Mariášky (Czech playing-card cartomancy)"],
-    "priceRange": "290–2500 CZK",
+    "priceRange": "290–2000 CZK",
     "currenciesAccepted": "CZK, EUR",
     "paymentAccepted": "QR code bank transfer, PayPal",
 }
