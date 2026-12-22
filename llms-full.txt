@@ -16,38 +16,35 @@ Key facts:
 Prices:
 
 - Tsa Tsa Card: 290 Kč / €12. One card and a voice note within 24 hours.
-- Quick Tea: 490 Kč / €20. One question, one straight answer.
 - Video readings: 990 Kč / €40 each. Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter. A private ~30-minute video, cards on camera, sent as an unlisted YouTube link, usually within 10 days.
 - Your 2027 Era: 1 490 Kč / €60. The year ahead, month by month. Videos go out towards the end of the year; Era readings are available until Valentine's Day.
-- Tête-à-Tête in Prague (in person, café Alchymist, Holešovice): 1 800 Kč / €75 for 60 minutes, 990 Kč / €40 for 30 minutes.
+- Tête-à-Tête in Prague (in person, café Alchymist, Holešovice): 1 800 Kč / €75 for 60 minutes.
 - Events: from 2 000 Kč / €80 per hour plus €20 travel. Brand launches, corporate parties, influencer events, weddings.
 
 ## Services (English)
 
 - [Online tarot reading](https://rezitarot.com/online-tarot-reading/): private online readings in English or Czech, from €12; video readings €40.
-- [Tarot reading in Prague](https://rezitarot.com/tarot-reading-prague/): Tête-à-Tête at café Alchymist, Holešovice. €75 / 60 min, €40 / 30 min.
-- [Fortune teller in Prague](https://rezitarot.com/fortune-teller-prague/): Czech mariášky card reading, tarot and runes, online or in person. From €12 online, €40 in person.
-- [Tarot reader for events](https://rezitarot.com/events/): brand launches, corporate parties, influencer events, weddings. From €80 per hour plus €20 travel.
+- [Tarot reading in Prague](https://rezitarot.com/tarot-reading-prague/): Tête-à-Tête at café Alchymist, Holešovice. €75 / 60 min.
+- [Fortune teller in Prague](https://rezitarot.com/fortune-teller-prague/): Czech mariášky card reading, tarot and runes, online or in person. From €12 online, €75 in person.
+- [Tarot reader for events](https://rezitarot.com/events/): brand launches, corporate parties, influencer events, weddings, group tarot rituals (full moon, new moon). From €80 per hour plus €20 travel.
 - [Workshops](https://rezitarot.com/workshops/): High Heels Oracle, a heels workshop for women led by Rezi; the first one is on Valentine's Day.
-- [Tarot rituals](https://rezitarot.com/tarot-rituals/): new moon and intention rituals in Prague.
 - [The Boudoir](https://rezitarot.com/boudoir/): Rezi's shop, opening soon.
 - [About Rezi](https://rezitarot.com/about/): story, approach and an "At a glance" fact box.
 
 ## Služby (česky)
 
 - [Výklad karet online](https://rezitarot.com/cs/vyklad-karet-online/): soukromé výklady online česky i anglicky, od 290 Kč; video výklady 990 Kč.
-- [Kartářka Praha, výklad karet osobně](https://rezitarot.com/cs/vyklad-karet-praha/): tête-à-tête v kavárně Alchymist v Holešovicích. 1 800 Kč / 60 min, 990 Kč / 30 min.
-- [Vědma Praha, výklad z mariášek, tarotu a run](https://rezitarot.com/cs/vedma-praha/): mariášové karty, tarot a runy online i osobně. Online od 290 Kč, osobně od 990 Kč.
-- [Kartářka a věštkyně na akce](https://rezitarot.com/cs/vestkyne-na-akce/): launche značek, firemní večírky, influencer eventy, svatby. Od 2 000 Kč za hodinu plus doprava 500 Kč.
+- [Kartářka Praha, výklad karet osobně](https://rezitarot.com/cs/vyklad-karet-praha/): tête-à-tête v kavárně Alchymist v Holešovicích. 1 800 Kč / 60 min.
+- [Vědma Praha, výklad z mariášek, tarotu a run](https://rezitarot.com/cs/vedma-praha/): mariášové karty, tarot a runy online i osobně. Online od 290 Kč, osobně 1 800 Kč.
+- [Kartářka a věštkyně na akce](https://rezitarot.com/cs/vestkyne-na-akce/): launche značek, firemní večírky, influencer eventy, svatby, tarotové rituály pro skupiny. Od 2 000 Kč za hodinu plus doprava 500 Kč.
 - [Workshopy](https://rezitarot.com/cs/workshopy/): High Heels Oracle, první na Valentýna.
-- [Tarotové rituály](https://rezitarot.com/cs/tarotove-ritualy/): novoluní a záměry v Praze.
 - [Budoár](https://rezitarot.com/cs/budoar/): obchod, brzy otevíráme.
 - [O mně](https://rezitarot.com/cs/o-mne/): příběh, přístup a box "Ve zkratce".
 
 ## Optional
 
-- [Homepage (English)](https://rezitarot.com/): all readings on one page.
-- [Homepage (česky)](https://rezitarot.com/cs/): všechny výklady na jedné stránce.
+- [Homepage (English)](https://rezitarot.com/): overview of the three offers.
+- [Homepage (česky)](https://rezitarot.com/cs/): přehled nabídky.
 - [Tarot Journal](https://rezitarot.com/blog.html) · [Tarotový zápisník](https://rezitarot.com/cs/blog.html)
 - [Full version of this file, with FAQs](https://rezitarot.com/llms-full.txt)
 - [Sitemap](https://rezitarot.com/sitemap.xml)
@@ -64,8 +61,8 @@ Source: https://rezitarot.com/about/
 - Since: 2005. Thousands of readings since.
 - Languages: English and Czech, online and in person.
 - Where: Online as private video readings, wherever you are. In Prague at a Tête-à-Tête at café Alchymist, Holešovice. At events in Prague and across the Czech Republic.
-- Online prices: Tsa Tsa Card €12 (290 Kč): one card and a voice note within 24 hours. Quick Tea €20 (490 Kč). Video readings €40 (990 Kč): a private ~30-minute video, usually within 10 days. Your 2027 Era €60 (1 490 Kč).
-- In Prague: Tête-à-Tête: €75 (1 800 Kč) for 60 minutes, €40 (990 Kč) for 30 minutes.
+- Online prices: Tsa Tsa Card €12 (290 Kč): one card and a voice note within 24 hours. Video readings €40 (990 Kč): a private ~30-minute video, usually within 10 days. Your 2027 Era €60 (1 490 Kč).
+- In Prague: Tête-à-Tête: €75 (1 800 Kč) for 60 minutes.
 - Events: from €80 per hour plus €20 travel: brand launches, corporate parties, influencer events and weddings.
 - Read for: The cast of an Apple TV series, Pandora’s Talisman collection event, IT companies, a major airline, large corporate events and events hosted by well-known personalities. ★★★★★ 5.0 on Google, 35+ reviews.
 - Booking: WhatsApp +420 737 079 739, email rezitarot@gmail.com (best for events), Instagram @psychicreziprague. Pay by QR code bank transfer or PayPal.
@@ -105,7 +102,7 @@ Source: https://rezitarot.com/online-tarot-reading/
 
 ### How much does an online tarot reading cost?
 
-The Tsa Tsa Card (one card and a voice note within 24 hours) is €12 and Quick Tea, for one question, is €20. The video readings Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay? and No Filter are €40 each, Your 2027 Era is €60. Pay by QR code bank transfer or PayPal. [All readings on one page](https://rezitarot.com/#table).
+The Tsa Tsa Card (one card and a voice note within 24 hours) is €12. The video readings Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay? and No Filter are €40 each, Your 2027 Era is €60. Pay by QR code bank transfer or PayPal.
 
 ### How does an online tarot reading work?
 
@@ -137,7 +134,7 @@ Source: https://rezitarot.com/tarot-reading-prague/
 
 ### How much is a tarot reading in Prague?
 
-A Tête-à-Tête with me in Prague is €75 (1 800 Kč) for 60 minutes or €40 (990 Kč) for 30. Online readings start at €12 (290 Kč); private video readings are €40 (990 Kč). Pay by QR code bank transfer or PayPal. Gift vouchers too.
+A Tête-à-Tête with me in Prague is €75 (1 800 Kč) for 60 minutes. Online readings start at €12 (290 Kč); private video readings are €40 (990 Kč). Pay by QR code bank transfer or PayPal. Gift vouchers too.
 
 ### Can I get a tarot reading in English in Prague?
 
@@ -177,7 +174,7 @@ I read in person at café Alchymist in Holešovice, Prague 7, at lunchtime or in
 
 ### How much does a psychic reading in Prague cost?
 
-Online readings start at €12, a private video reading is €40. In person in Prague it’s €40 for 30 minutes or €75 for 60 minutes. Pay by QR code bank transfer or PayPal. Every reading also comes as a gift voucher.
+Online readings start at €12, a private video reading is €40. In person in Prague it’s €75 for 60 minutes. Pay by QR code bank transfer or PayPal. Every reading also comes as a gift voucher.
 
 ### What are mariášky?
 
@@ -221,7 +218,7 @@ From €80 per hour plus €20 travel. The total depends on how many hours you b
 
 ### How do I book a tarot reader for a corporate event in Prague?
 
-Email [rezitarot@gmail.com](mailto:rezitarot@gmail.com?subject=Tarot%20for%20our%20event) or WhatsApp +420 737 079 739 with the date, venue, guest count and timing. I reply with what’s free and how many hours make sense. The rate is from €80 per hour plus €20 travel, in English or Czech.
+Email [rezitarot@gmail.com](mailto:rezitarot@gmail.com?subject=Enquiry%3A%20tarot%20reader%20for%20an%20event&body=Hi%20Rezi%2C%0AI%E2%80%99d%20like%20to%20book%20you%20for%20an%20event.%0A%0ADate%3A%20%0APlace%20%28venue%2C%20city%29%3A%20%0ANumber%20of%20guests%3A%20%0ADress%20code%3A%20%0AOur%20ideas%3A%20%0A%0AThank%20you%21) or WhatsApp +420 737 079 739 with the date, venue, guest count and timing. I reply with what’s free and how many hours make sense. The rate is from €80 per hour plus €20 travel, in English or Czech.
 
 ### Can I book a tarot reader for a wedding in Prague?
 
@@ -237,7 +234,7 @@ Yes. My readings are light, kind and a little spicy: no doom, no curses, no heal
 
 ### How far ahead should I book?
 
-Weddings and weekend dates go first, so book those as early as you can. For smaller nights, [message me](mailto:rezitarot@gmail.com?subject=Tarot%20for%20our%20event) and I’ll tell you straight what’s free.
+Weddings and weekend dates go first, so book those as early as you can. For smaller nights, [message me](mailto:rezitarot@gmail.com?subject=Enquiry%3A%20tarot%20reader%20for%20an%20event&body=Hi%20Rezi%2C%0AI%E2%80%99d%20like%20to%20book%20you%20for%20an%20event.%0A%0ADate%3A%20%0APlace%20%28venue%2C%20city%29%3A%20%0ANumber%20of%20guests%3A%20%0ADress%20code%3A%20%0AOur%20ideas%3A%20%0A%0AThank%20you%21) and I’ll tell you straight what’s free.
 
 ## O mně
 
@@ -247,9 +244,9 @@ Source: https://rezitarot.com/cs/o-mne/
 - Od kdy: Od roku 2005. Od té doby tisíce výkladů.
 - Jazyky: Česky i anglicky, online i osobně.
 - Kde: Online jako soukromé video, ať jsi kdekoli. V Praze na tête-à-tête v kavárně Alchymist v Holešovicích. Na eventech v Praze i po celé republice.
-- Ceny online: Tsa Tsa Card 290 Kč: jedna karta a hlasovka do 24 hodin. Quick Tea 490 Kč. Video výklady 990 Kč: soukromé video zhruba na 30 minut, obvykle do 10 dní. Your 2027 Era 1 490 Kč.
-- Osobně v Praze: Tête-à-tête: 1 800 Kč za 60 minut, 990 Kč za 30 minut.
-- Eventy: od 2 000 Kč za hodinu plus doprava 500 Kč: launche značek, firemní večírky, influencer eventy a svatby.
+- Ceny online: Tsa Tsa Card 290 Kč: jedna karta a hlasovka do 24 hodin. Video výklady 990 Kč: soukromé video zhruba na 30 minut, obvykle do 10 dní. Your 2027 Era 1 490 Kč.
+- Osobně v Praze: Tête-à-tête: 1 800 Kč za 60 minut.
+- Eventy: od 2 000 Kč za hodinu plus doprava 500 Kč: launche značek, firemní večírky, influencer eventy a svatby.
 - Vykládala jsem: Pro herce seriálu od Apple TV, na eventu Pandory ke kolekci Talisman, pro IT firmy, pro velkou leteckou společnost, na velkých korporátních eventech a na eventech známých osobností. ★★★★★ 5,0 na Googlu, 35+ recenzí.
 - Rezervace: WhatsApp +420 737 079 739, e-mail rezitarot@gmail.com (hlavně eventy), Instagram @psychicreziprague. Platba QR kódem, nebo PayPalem.
 - Co nevykládám: Zdravotní otázky a nic nelegálního. Výklad je inspirace a sebereflexe, ne lékařská, právní ani finanční rada.
@@ -288,7 +285,7 @@ Source: https://rezitarot.com/cs/vyklad-karet-online/
 
 ### Kolik stojí výklad karet online?
 
-Tsa Tsa Card (jedna karta a hlasovka do 24 hodin) stojí 290 Kč, Quick Tea na jednu otázku 490 Kč. Video výklady Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay? a No Filter jsou za 990 Kč, Your 2027 Era za 1 490 Kč. Zaplatíš QR kódem, nebo PayPalem.
+Tsa Tsa Card (jedna karta a hlasovka do 24 hodin) stojí 290 Kč. Video výklady Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay? a No Filter jsou za 990 Kč, Your 2027 Era za 1 490 Kč. Zaplatíš QR kódem, nebo PayPalem.
 
 ### Jak probíhá výklad karet online?
 
@@ -324,7 +321,7 @@ Source: https://rezitarot.com/cs/vyklad-karet-praha/
 
 ### Kolik stojí kartářka v Praze?
 
-Osobní výklad karet u mě v Praze (tête-à-tête) stojí 1 800 Kč za 60 minut, nebo 990 Kč za 30 minut. Výklad karet online začíná na 290 Kč. Zaplatíš QR kódem, nebo PayPalem. Výklad můžeš darovat i jako poukaz.
+Osobní výklad karet u mě v Praze (tête-à-tête) stojí 1 800 Kč za 60 minut. Výklad karet online začíná na 290 Kč. Zaplatíš QR kódem, nebo PayPalem. Výklad můžeš darovat i jako poukaz.
 
 ### Jak probíhá výklad karet osobně?
 
@@ -336,7 +333,7 @@ V kavárně Alchymist v Holešovicích. Tam vykládám tête-à-tête, přes ob�
 
 ### Osobně, nebo online: co si vybrat?
 
-Osobně, když chceš sedět u stolu a ptát se průběžně. Online, když chceš výklad ve svém tempu, nebo nejsi v Praze. Tête-à-tête stojí 1 800 Kč za 60 minut, online výklady od 290 do 1 490 Kč a většina přijde jako soukromé video zhruba na 30 minut, obvykle do 10 dní.
+Osobně, když chceš sedět u stolu a ptát se průběžně. Online, když chceš výklad ve svém tempu, nebo nejsi v Praze. Tête-à-tête stojí 1 800 Kč za 60 minut, online výklady od 290 do 1 490 Kč a většina přijde jako soukromé video zhruba na 30 minut, obvykle do 10 dní.
 
 ### Jak zjistím volný termín?
 
@@ -364,7 +361,7 @@ Kartářka vykládá karty, vědma vidí souvislosti. U mě je to jedno a toté�
 
 ### Kolik stojí vědma nebo kartářka v Praze?
 
-Výklad karet online začíná na 290 Kč, soukromý videovýklad stojí 990 Kč. Osobně v Praze stojí výklad 990 Kč za 30 minut, nebo 1 800 Kč za 60 minut. Zaplatíš QR kódem, nebo PayPalem. Každý výklad můžeš darovat i jako poukaz.
+Výklad karet online začíná na 290 Kč, soukromý videovýklad stojí 990 Kč. Osobně v Praze stojí výklad 1 800 Kč za 60 minut. Zaplatíš QR kódem, nebo PayPalem. Každý výklad můžeš darovat i jako poukaz.
 
 ### Vykládáš z mariášových karet?
 
@@ -392,11 +389,11 @@ Source: https://rezitarot.com/cs/vestkyne-na-akce/
 
 ### Jak funguje věštkyně na akci?
 
-Platíš po hodinách, od 2 000 Kč za hodinu plus doprava 500 Kč. Stačí mi stolek a dvě židle. Hosté za mnou chodí během večera na krátké osobní výklady, česky i anglicky.
+Platíš po hodinách, od 2 000 Kč za hodinu plus doprava 500 Kč. Stačí mi stolek a dvě židle. Hosté za mnou chodí během večera na krátké osobní výklady, česky i anglicky.
 
 ### Na jaké eventy jezdíš?
 
-Launche značek, firemní večírky, influencer eventy a svatby, v Praze i mimo ni. Vykládala jsem pro herce seriálu od Apple TV, na eventu Pandory ke kolekci Talisman, pro IT firmy, pro velkou leteckou společnost, na velkých korporátních eventech i na eventech známých osobností.
+Launche značek, firemní večírky, influencer eventy, svatby a tarotové rituály pro skupiny, v Praze i mimo ni. Vykládala jsem pro herce seriálu od Apple TV, na eventu Pandory ke kolekci Talisman, pro IT firmy, pro velkou leteckou společnost, na velkých korporátních eventech i na eventech známých osobností.
 
 ### Velký event, nebo malá parta?
 
@@ -404,15 +401,15 @@ Na velkém eventu se hosté u mého stolu střídají. [Na menší oslavě](http
 
 ### Kolik stojí kartářka na akci?
 
-Od 2 000 Kč za hodinu plus doprava 500 Kč. Celková cena záleží na tom, kolik hodin si objednáš. Napiš mi počet hostů a já ti navrhnu, kolik hodin se hodí. U akcí mimo Prahu se na cestě domluvíme předem.
+Od 2 000 Kč za hodinu plus doprava 500 Kč. Celková cena záleží na tom, kolik hodin si objednáš. Napiš mi počet hostů a já ti navrhnu, kolik hodin se hodí. U akcí mimo Prahu se na cestě domluvíme předem.
 
 ### Jak objednat kartářku na firemní akci?
 
-Napiš na [rezitarot@gmail.com](mailto:rezitarot@gmail.com?subject=Tarot%20na%20n%C3%A1%C5%A1%20event), nebo na WhatsApp +420 737 079 739: datum, místo, počet hostů a program. Odpovím, jestli mám volno a kolik hodin dává smysl. Cena je od 2 000 Kč za hodinu plus doprava 500 Kč, česky i anglicky.
+Napiš na [rezitarot@gmail.com](mailto:rezitarot@gmail.com?subject=Popt%C3%A1vka%3A%20kart%C3%A1%C5%99ka%20na%20event&body=Ahoj%20Rezi%2C%0Achci%20t%C4%9B%20pozvat%20na%20event.%0A%0ADatum%3A%20%0AM%C3%ADsto%20%28podnik%2C%20m%C4%9Bsto%29%3A%20%0APo%C4%8Det%20host%C5%AF%3A%20%0ADress%20code%3A%20%0ANa%C5%A1e%20p%C5%99edstava%3A%20%0A%0AD%C3%ADky%21), nebo na WhatsApp +420 737 079 739: datum, místo, počet hostů a program. Odpovím, jestli mám volno a kolik hodin dává smysl. Cena je od 2 000 Kč za hodinu plus doprava 500 Kč, česky i anglicky.
 
 ### Dá se objednat kartářka na svatbu?
 
-Ano. Svatby patří k eventům, na které jezdím. Hosté za mnou chodí jeden po druhém na krátké osobní výklady, česky i anglicky, od 2 000 Kč za hodinu plus doprava 500 Kč. Svatební víkendy mizí jako první, tak mi pošli datum co nejdřív.
+Ano. Svatby patří k eventům, na které jezdím. Hosté za mnou chodí jeden po druhém na krátké osobní výklady, česky i anglicky, od 2 000 Kč za hodinu plus doprava 500 Kč. Svatební víkendy mizí jako první, tak mi pošli datum co nejdřív.
 
 ### Kolik hostů stihneš za hodinu?
 
@@ -424,4 +421,4 @@ Jasně. Moje výklady jsou lehké, laskavé a trochu spicy: žádné strašení,
 
 ### Jak dopředu se ozvat?
 
-Svatby a víkendy mizí jako první, tak piš co nejdřív. U menších eventů mi [napiš datum](mailto:rezitarot@gmail.com?subject=Tarot%20na%20n%C3%A1%C5%A1%20event) a hned ti řeknu, jestli ho mám volné.
+Svatby a víkendy mizí jako první, tak piš co nejdřív. U menších eventů mi [napiš datum](mailto:rezitarot@gmail.com?subject=Popt%C3%A1vka%3A%20kart%C3%A1%C5%99ka%20na%20event&body=Ahoj%20Rezi%2C%0Achci%20t%C4%9B%20pozvat%20na%20event.%0A%0ADatum%3A%20%0AM%C3%ADsto%20%28podnik%2C%20m%C4%9Bsto%29%3A%20%0APo%C4%8Det%20host%C5%AF%3A%20%0ADress%20code%3A%20%0ANa%C5%A1e%20p%C5%99edstava%3A%20%0A%0AD%C3%ADky%21) a hned ti řeknu, jestli ho mám volné.

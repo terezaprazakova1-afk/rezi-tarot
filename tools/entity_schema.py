@@ -99,23 +99,19 @@ PERSON_SHARED = {
 OFFERS = {
     "en": [
         ("Tsa Tsa Card", "One card and a voice note within 24 hours.", 290, 12, "online-tarot-reading/", False),
-        ("Quick Tea", "One question, one straight answer. The easy way in for a first reading.", 490, 20, "online-tarot-reading/", False),
         ("Private video reading (Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter)",
          "A private ~30-minute video reading made for you, cards on camera, sent as an unlisted YouTube link, usually within 10 days. English or Czech.", 990, 40, "online-tarot-reading/", False),
         ("Your 2027 Era", "Your 2027 month by month on private video. Videos go out towards the end of the year; Era readings run until Valentine’s Day.", 1490, 60, "online-tarot-reading/", False),
-        ("Tête-à-Tête: private tarot reading in Prague, 60 minutes", "Face to face at café Alchymist, Holešovice, Prague. Tarot or oracle, English or Czech.", 1690, 70, "tarot-reading-prague/", False),
-        ("Tête-à-Tête: private tarot reading in Prague, 30 minutes", "Face to face at café Alchymist, Holešovice, Prague. Tarot or oracle, English or Czech.", 990, 40, "tarot-reading-prague/", False),
-        ("Tarot reader for events", "Brand launches, corporate parties, influencer events and weddings. Booked by the hour, English or Czech.", 2500, 100, "events/", True),
+        ("Tête-à-Tête: private tarot reading in Prague, 60 minutes", "Face to face at café Alchymist, Holešovice, Prague. Tarot or oracle, English or Czech.", 1800, 75, "tarot-reading-prague/", False),
+        ("Tarot reader for events", "Brand launches, corporate parties, influencer events and weddings. Booked by the hour, English or Czech.", 2000, 80, "events/", True),
     ],
     "cs": [
         ("Tsa Tsa Card", "Jedna karta a hlasovka do 24 hodin.", 290, 12, "cs/vyklad-karet-online/", False),
-        ("Quick Tea", "Jedna otázka, jedna přímá odpověď. Ideální první výklad.", 490, 20, "cs/vyklad-karet-online/", False),
         ("Soukromý video výklad (Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter)",
          "Soukromé cca 30minutové video jen pro tebe, karty na kameře, jako neveřejný odkaz na YouTube, obvykle do 10 dní. Česky, nebo anglicky.", 990, 40, "cs/vyklad-karet-online/", False),
         ("Your 2027 Era", "Tvůj rok 2027 měsíc po měsíci na soukromém videu. Videa posílám ke konci roku, Era výklady dělám do Valentýna.", 1490, 60, "cs/vyklad-karet-online/", False),
-        ("Tête-à-tête: osobní výklad karet v Praze, 60 minut", "Tváří v tvář v kavárně Alchymist v Holešovicích. Tarot, nebo orákulum, česky i anglicky.", 1690, 70, "cs/vyklad-karet-praha/", False),
-        ("Tête-à-tête: osobní výklad karet v Praze, 30 minut", "Tváří v tvář v kavárně Alchymist v Holešovicích. Tarot, nebo orákulum, česky i anglicky.", 990, 40, "cs/vyklad-karet-praha/", False),
-        ("Kartářka a věštkyně na akce", "Launche značek, firemní večírky, influencer eventy a svatby. Na hodiny, česky i anglicky.", 2500, 100, "cs/vestkyne-na-akce/", True),
+        ("Tête-à-tête: osobní výklad karet v Praze, 60 minut", "Tváří v tvář v kavárně Alchymist v Holešovicích. Tarot, nebo orákulum, česky i anglicky.", 1800, 75, "cs/vyklad-karet-praha/", False),
+        ("Kartářka a věštkyně na akce", "Launche značek, firemní večírky, influencer eventy a svatby. Na hodiny, česky i anglicky.", 2000, 80, "cs/vestkyne-na-akce/", True),
     ],
 }
 

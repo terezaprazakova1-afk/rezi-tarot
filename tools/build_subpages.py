@@ -42,28 +42,26 @@ WA = {
     "en_event": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20we%27d%20love%20you%20at%20our%20event.%20Date%3A%20",
     "cs_event": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chceme%20t%C4%9B%20na%20event.%20Datum%3A%20",
 }
-MAIL_EVENT = {
-    "en": "mailto:rezitarot@gmail.com?subject=Tarot%20for%20our%20event",
-    "cs": "mailto:rezitarot@gmail.com?subject=Tarot%20na%20n%C3%A1%C5%A1%20event",
+MAIL_EVENT = {  # pre-filled enquiry, same points as the old form
+    "en": "mailto:rezitarot@gmail.com?subject=Enquiry%3A%20tarot%20reader%20for%20an%20event&body=Hi%20Rezi%2C%0AI%E2%80%99d%20like%20to%20book%20you%20for%20an%20event.%0A%0ADate%3A%20%0APlace%20%28venue%2C%20city%29%3A%20%0ANumber%20of%20guests%3A%20%0ADress%20code%3A%20%0AOur%20ideas%3A%20%0A%0AThank%20you%21",
+    "cs": "mailto:rezitarot@gmail.com?subject=Popt%C3%A1vka%3A%20kart%C3%A1%C5%99ka%20na%20event&body=Ahoj%20Rezi%2C%0Achci%20t%C4%9B%20pozvat%20na%20event.%0A%0ADatum%3A%20%0AM%C3%ADsto%20%28podnik%2C%20m%C4%9Bsto%29%3A%20%0APo%C4%8Det%20host%C5%AF%3A%20%0ADress%20code%3A%20%0ANa%C5%A1e%20p%C5%99edstava%3A%20%0A%0AD%C3%ADky%21",
 }
 
 # ---------------------------------------------------------------- navigation
 NAV = {
     "en": [
-        ("readings", "Readings", "/online-tarot-reading/"),
+        ("readings", "Online", "/online-tarot-reading/"),
+        ("tete", "In person", "/tarot-reading-prague/"),
         ("events", "Events", "/events/"),
-        ("boudoir", "The Boudoir", "/boudoir/"),
-        ("workshops", "Workshops", "/workshops/"),
+        ("boudoir", "Boudoir", "/boudoir/"),
         ("about", "About", "/about/"),
-        ("journal", "Journal", "/blog.html"),
     ],
     "cs": [
-        ("readings", "Výklady", "/cs/vyklad-karet-online/"),
+        ("readings", "Online", "/cs/vyklad-karet-online/"),
+        ("tete", "Seance v Praze", "/cs/vyklad-karet-praha/"),
         ("events", "Eventy", "/cs/vestkyne-na-akce/"),
         ("boudoir", "Budoár", "/cs/budoar/"),
-        ("workshops", "Workshopy", "/cs/workshopy/"),
         ("about", "O mně", "/cs/o-mne/"),
-        ("journal", "Journal", "/cs/blog.html"),
     ],
 }
 FOOTER_NAV = {
@@ -73,8 +71,6 @@ FOOTER_NAV = {
         ("fortune", "Fortune teller in Prague", "/fortune-teller-prague/"),
         ("events", "Events", "/events/"),
         ("boudoir", "The Boudoir", "/boudoir/"),
-        ("workshops", "Workshops", "/workshops/"),
-        ("rituals", "Rituals", "/tarot-rituals/"),
         ("about", "About", "/about/"),
         ("journal", "Journal", "/blog.html"),
     ],
@@ -84,22 +80,20 @@ FOOTER_NAV = {
         ("fortune", "Vědma a mariášky", "/cs/vedma-praha/"),
         ("events", "Eventy", "/cs/vestkyne-na-akce/"),
         ("boudoir", "Budoár", "/cs/budoar/"),
-        ("workshops", "Workshopy", "/cs/workshopy/"),
-        ("rituals", "Rituály", "/cs/tarotove-ritualy/"),
         ("about", "O mně", "/cs/o-mne/"),
         ("journal", "Journal", "/cs/blog.html"),
     ],
 }
 # which header item lights up for pages that are not themselves in the header
-NAV_PARENT = {"rituals": "workshops", "tete": "readings", "fortune": "readings"}
+NAV_PARENT = {"fortune": "tete"}
 UI = {
-    "en": dict(home="/", book="Book", book_long="Book a reading", book_href="/#table",
+    "en": dict(home="/", book="Message me", book_href="#book",
                skip="Skip to content", main_label="Main", mobile_label="Mobile",
                open="Open menu", close="Close menu", lang_short="CZ", lang_long="Česky",
                lang_code="cs", pages_label="Pages", place="Prague · since 2005",
                legal="Guidance and reflection, not medical, legal or financial advice.",
                rights="© Rezi Tarot"),
-    "cs": dict(home="/cs/", book="Chci výklad", book_long="Chci výklad", book_href="/cs/#table",
+    "cs": dict(home="/cs/", book="Napiš mi", book_href="#book",
                skip="Přeskočit na obsah", main_label="Hlavní menu", mobile_label="Mobilní menu",
                open="Otevřít menu", close="Zavřít menu", lang_short="EN", lang_long="English",
                lang_code="en", pages_label="Stránky", place="Praha · od roku 2005",
@@ -112,12 +106,12 @@ UI = {
 PAGES = [
     dict(out="about/index.html", lang="en", nav="about", frag="en/about.html", cta=dict(
         kicker="Your move", title="Pull up <em>a chair.</em>",
-        text="WhatsApp for readings and rituals, email for events. Tell me what’s on your mind and I’ll take it from there.",
-        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/#table"))),
+        text="WhatsApp for readings, email for events. Tell me what’s on your mind and I’ll take it from there.",
+        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
     dict(out="online-tarot-reading/index.html", lang="en", nav="readings", frag="en/online.html", cta=dict(
         kicker="Ready when you are", title="Your cards are <em>waiting.</em>",
         text="Tell me what’s on your mind and I’ll record a private video reading just for you. Pay by QR code or PayPal. Gift vouchers for every reading.",
-        primary=("Book via WhatsApp", WA["en_online"]), secondary=("See every reading", "/#table"))),
+        primary=("Book via WhatsApp", WA["en_online"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
     dict(out="tarot-reading-prague/index.html", lang="en", nav="tete", frag="en/prague.html", cta=dict(
         kicker="Lunchtime or evening, a few spots a month", title="Pull up <em>a chair.</em>",
         text="Send me your Prague dates on WhatsApp and I’ll confirm personally. English or Czech, tarot or oracle, your questions or none at all.",
@@ -126,65 +120,57 @@ PAGES = [
         kicker="Your move", title="Tell me about <em>your night.</em>",
         text="Email or WhatsApp, whichever is quicker for you. Send me the date, the place and the vibe, and I’ll tell you straight what’s free.",
         primary=("Book Rezi for your event", MAIL_EVENT["en"]), secondary=("Quick question? WhatsApp", WA["en_event"]))),
-    dict(out="tarot-rituals/index.html", lang="en", nav="rituals", frag="en/rituals.html", cta=dict(
-        kicker="Your move", title="What are you <em>marking?</em>",
-        text="Message me and tell me what you’re marking. Rather start with a reading? Pick one and we’ll go from there.",
-        primary=("Book a ritual", WA["en_ritual"]), secondary=("Pick a reading", "/#table"))),
     dict(out="blog.html", lang="en", nav="journal", frag="en/blog.html", cta=dict(
         kicker="Your move", title="Words are lovely. <em>Cards are better.</em>",
         text="Pick a reading and hear what the cards have been saving for you.",
-        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/#table"))),
+        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
     dict(out="cs/o-mne/index.html", lang="cs", nav="about", frag="cs/o-mne.html", cta=dict(
         kicker="Začni", title="Karty už <em>čekají.</em>",
-        text="Napiš mi. Domluvíme výklad, rituál, nebo stůl s kartami na tvůj event.",
-        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/#table"))),
+        text="Napiš mi. Domluvíme výklad, nebo stůl s kartami na tvůj event.",
+        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/vyklad-karet-online/#readings"))),
     dict(out="cs/vyklad-karet-online/index.html", lang="cs", nav="readings", frag="cs/online.html", cta=dict(
         kicker="Až budeš ready", title="Karty už <em>čekají.</em>",
         text="Napiš mi, co se děje, a já ti natočím soukromé video jen pro tebe. Zaplatíš QR kódem, nebo PayPalem. Ke každému výkladu i dárkový poukaz.",
-        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Celé menu výkladů", "/cs/#table"))),
+        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Celé menu výkladů", "/cs/vyklad-karet-online/#readings"))),
     dict(out="cs/vyklad-karet-praha/index.html", lang="cs", nav="tete", frag="cs/praha.html", cta=dict(
         kicker="Přes oběd i večer, jen pár termínů", title="Přisedni si <em>ke stolu.</em>",
         text="Napiš mi na WhatsApp, kdy se ti to hodí, a termín ti potvrdím osobně. Česky, nebo anglicky. Tarot, nebo orákulum.",
         primary=("Chci tête-à-tête", WA["cs_tete"]), secondary=("Radši online", "/cs/vyklad-karet-online/"))),
     dict(out="cs/vestkyne-na-akce/index.html", lang="cs", nav="events", frag="cs/akce.html", cta=dict(
         kicker="Začni", title="Pověz mi o <em>svém eventu.</em>",
-        text="Pověz mi o svém eventu. Jsem zvědavá. Pošli datum, místo a vibe a hned ti řeknu, jestli ho mám volné.",
+        text="Pošli mi datum, místo a svoji představu a hned ti řeknu, jestli mám volno.",
         primary=("Chci Rezi na event", MAIL_EVENT["cs"]), secondary=("Rychle přes WhatsApp", WA["cs_event"]))),
-    dict(out="cs/tarotove-ritualy/index.html", lang="cs", nav="rituals", frag="cs/ritualy.html", cta=dict(
-        kicker="Začni", title="Co chceš <em>oslavit?</em>",
-        text="Napiš mi, co chceš oslavit nebo uzavřít. A jestli chceš nejdřív jen nahlédnout, vyber si výklad.",
-        primary=("Chci rituál", WA["cs_ritual"]), secondary=("Vyber si výklad", "/cs/#table"))),
     dict(out="cs/blog.html", lang="cs", nav="journal", frag="cs/blog.html", cta=dict(
         kicker="Začni", title="Slova jsou krásná. <em>Karty jsou lepší.</em>",
         text="Dej si výklad a poslechni si, co pro tebe karty schovávají.",
-        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/#table"))),
+        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/vyklad-karet-online/#readings"))),
     dict(out="boudoir/index.html", lang="en", nav="boudoir", frag="en/boudoir.html", cta=dict(
         kicker="While the doors are closed", title="Start with <em>the cards.</em>",
         text="The Boudoir opens soon. Until then, the best ritual is a good reading: pick one and I’ll tell you which little tool goes with it.",
-        primary=("Book a reading", "/#table"), secondary=("Join the waitlist", "#waitlist"))),
+        primary=("Book a reading", "/online-tarot-reading/#readings"), secondary=("Join the waitlist", "#waitlist"))),
     dict(out="workshops/index.html", lang="en", nav="workshops", frag="en/workshops.html", cta=dict(
         kicker="First one on Valentine’s Day", title="Put me on <em>the list.</em>",
         text="Details very soon. Message me on WhatsApp and you’ll be the first to know when the date and the place are set.",
-        primary=("Put me on the list", "https://wa.me/420737079739?text=Hi%20Rezi%2C%20put%20me%20on%20the%20High%20Heels%20Oracle%20list"), secondary=("Tarot rituals", "/tarot-rituals/"))),
+        primary=("Put me on the list", "https://wa.me/420737079739?text=Hi%20Rezi%2C%20put%20me%20on%20the%20High%20Heels%20Oracle%20list"), secondary=("Book me for an event", "/events/"))),
     dict(out="cs/budoar/index.html", lang="cs", nav="boudoir", frag="cs/budoar.html", cta=dict(
         kicker="Než se dveře otevřou", title="Začni <em>u karet.</em>",
         text="Budoár brzy otevírám. Do té doby je nejlepší rituál dobrý výklad: vyber si ho a já ti řeknu, která drobnost k němu sedí.",
-        primary=("Chci výklad", "/cs/#table"), secondary=("Na guest list", "#waitlist"))),
+        primary=("Chci výklad", "/cs/vyklad-karet-online/#readings"), secondary=("Na guest list", "#waitlist"))),
     dict(out="cs/workshopy/index.html", lang="cs", nav="workshops", frag="cs/workshopy.html", cta=dict(
         kicker="Ten první už na Valentýna", title="Zapiš se <em>na waitlist.</em>",
         text="Detaily brzy. Napiš mi na WhatsApp a dozvíš se mezi prvními, kdy a kde to bude.",
-        primary=("Zapiš mě na waitlist", "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20zapi%C5%A1%20m%C4%9B%20na%20High%20Heels%20Oracle"), secondary=("Tarotové rituály", "/cs/tarotove-ritualy/"))),
+        primary=("Zapiš mě na waitlist", "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20zapi%C5%A1%20m%C4%9B%20na%20High%20Heels%20Oracle"), secondary=("Pozvi mě na event", "/cs/vestkyne-na-akce/"))),
     dict(out="fortune-teller-prague/index.html", lang="en", nav="fortune", frag="en/fortune-teller.html", cta=dict(
         kicker="Your move", title="Let the cards <em>speak.</em>",
         text="Message me on WhatsApp: online or at my table in Prague, in English or Czech. I’ll pick the cards your question needs.",
-        primary=("Book a reading", WA["en_cards"]), secondary=("See every reading", "/#table"))),
+        primary=("Book a reading", WA["en_cards"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
     dict(out="cs/vedma-praha/index.html", lang="cs", nav="fortune", frag="cs/vedma.html", cta=dict(
         kicker="Začni", title="Nech karty <em>mluvit.</em>",
         text="Napiš mi na WhatsApp: online, nebo u mého stolu v Praze, česky i anglicky. Karty vyberu podle toho, co tvoje otázka potřebuje.",
-        primary=("Chci výklad", WA["cs_mariasky"]), secondary=("Celé menu výkladů", "/cs/#table"))),
+        primary=("Chci výklad", WA["cs_mariasky"]), secondary=("Celé menu výkladů", "/cs/vyklad-karet-online/#readings"))),
 ]
 
-NIGHTOUT_CSS = '<link rel="stylesheet" href="/assets/nightout.css">'
+NIGHTOUT_CSS = '<link rel="stylesheet" href="/assets/nightout.css?v=2">'
 
 
 # ---------------------------------------------------------------- helpers
@@ -271,7 +257,6 @@ def closing_cta(lang, cta):
 <div class="n-wrap n-wrap--wide n-stack n-stack--xl">
 <div class="n-split n-split--end">
 <div class="n-final__head n-split__text">
-<p class="n-kicker">{cta['kicker']}</p>
 <h2 class="n-h2" id="book-h">{cta['title']}</h2>
 </div>
 <div class="n-stack n-final__aside">
@@ -309,8 +294,7 @@ def footer(lang, active, lang_href):
 </div>
 <p class="n-footer__legal">{t['rights']} · {t['legal']}</p>
 </div>
-</footer>
-<a class="n-float n-pill" href="{t['book_href']}">{t['book_long']}</a>"""
+</footer>"""
 
 
 # ---------------------------------------------------------------- build

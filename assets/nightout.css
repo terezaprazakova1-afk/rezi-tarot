@@ -360,3 +360,54 @@ section[id],article[id],header[id]{scroll-margin-top:84px}
 .n-more__body ul{margin:6px 0 12px;padding-left:18px}
 .n-more__body p{margin:0 0 6px}
 .n-more__label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+
+/* ==========================================================================
+   Dark & mystical layer (Dec 2026): brings every subpage in line with the
+   homepage: all-night palette, arched photos, soft wine glow, sentence case.
+   ========================================================================== */
+body.n-body{font-weight:400;overflow-x:clip}
+.n-cream{background:var(--night);color:var(--cream);--fg:var(--cream);--body:rgba(246,238,227,.84);--muted:rgba(246,238,227,.7);--accent:var(--rose);--line:rgba(246,238,227,.14);--line-strong:rgba(233,184,166,.45);--frame:var(--night);border-top:1px solid #2a1517}
+.n-body,.n-night{--body:rgba(246,238,227,.84);--muted:rgba(246,238,227,.7)}
+.n-cream :focus-visible{outline-color:var(--rose)}
+.n-display{font-size:clamp(50px,7.4vw,112px);line-height:.94}
+.n-display--md{font-size:clamp(44px,5.8vw,88px);line-height:.96}
+.n-h2,.n-final .n-h2{font-size:clamp(40px,5.4vw,72px);line-height:1}
+.n-h2--sm{font-size:clamp(34px,4.2vw,56px)}
+.n-lead,.n-text,.n-prose{line-height:1.65}
+
+/* labels in plain sentence case */
+.n-tags,.n-meta,.n-figure figcaption,.n-gallery figcaption,.n-quote figcaption,.n-stats span,.n-offer__tag,.n-contacts span,.n-more summary,.n-more__label,.n-lbl,.n-post__cat,.n-post__meta,.n-footer__nav{font-size:15px;letter-spacing:0;text-transform:none}
+.n-tags li:not(:last-child)::after{margin:0 10px}
+
+/* buttons: same as the homepage */
+.n-pill--lg{font-size:17px;letter-spacing:0;text-transform:none;min-height:58px}
+main .n-hero .n-pill--lg,.n-body main .n-hero a.n-pill--lg{background:var(--wine);color:var(--cream)}
+main .n-hero .n-pill--lg:hover,.n-body main .n-hero a.n-pill--lg:hover{background:var(--rose);color:var(--night)}
+.n-cream .n-pill,.n-body .n-cream a.n-pill{background:var(--rose);color:var(--night)}
+.n-cream .n-pill:hover,.n-body .n-cream a.n-pill:hover{background:var(--cream);color:var(--night)}
+.n-cta,.n-offer__side .n-cta{font-size:16px;font-weight:500;letter-spacing:0;text-transform:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;transition:color .3s ease}
+.n-cta::after,.n-offer__side .n-cta::after{display:none}
+
+/* arched, wine-tinted photos with a slow halo of rays */
+.n-hero{align-items:center}
+.n-hero__media{flex-basis:400px;isolation:isolate;padding:11px;border:1px solid var(--rose);border-radius:999px 999px 0 0}
+.n-hero__media::before{content:'';position:absolute;z-index:-1;left:-45%;top:-28%;width:190%;height:118%;background:radial-gradient(closest-side,rgba(107,15,26,.75),rgba(107,15,26,0));animation:n-breathe 7s ease-in-out infinite;pointer-events:none}
+.n-hero__media>img:first-child{border-radius:999px 999px 0 0;aspect-ratio:400/590;max-height:none;filter:brightness(.74) contrast(1.14) saturate(.85)}
+.n-hero__media .n-hero__inset{display:none}
+.n-frame{padding:11px;border:1px solid var(--accent);border-radius:999px 999px 0 0}
+.n-frame::before{display:none}
+.n-frame img{transform:none;border-radius:999px 999px 0 0;aspect-ratio:3/4}
+.n-frame--land img{aspect-ratio:3/4}
+.n-frame img,.n-gallery img,.n-figure img,.n-img-portrait,.n-strip img,.n-shelf img,.n-article__img img{filter:brightness(.78) contrast(1.12) saturate(.85)}
+.n-final{position:relative;overflow:hidden;background:var(--night);border-top:1px solid #2a1517}
+.n-final::before{content:'';position:absolute;left:50%;top:0;width:1100px;height:100%;margin-left:-550px;background:radial-gradient(closest-side,rgba(107,15,26,.8),rgba(107,15,26,0));animation:n-breathe 7s ease-in-out infinite;pointer-events:none}
+.n-final>*{position:relative}
+@keyframes n-breathe{50%{opacity:.55}}
+@media (max-width:860px){
+  .n-hero__media,.n-hero__media:has(.n-hero__inset){width:min(100%,400px);flex-basis:auto;padding:10px}
+  .n-body .n-footer__nav a{color:var(--cream)}
+  .n-footer__row,.n-footer__legal{font-size:14px;letter-spacing:0;color:rgba(246,238,227,.8)}
+  .n-footer__in{padding-bottom:48px}
+}
+@media (prefers-reduced-motion:reduce){.n-hero__media::before,.n-final::before{animation:none}}
+#main{overflow-x:clip}
