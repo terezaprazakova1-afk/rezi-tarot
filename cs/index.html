@@ -143,9 +143,10 @@ a{color:#e9b8a6}a:hover{color:#f6eee3}
 <svg class="halo" viewBox="0 0 600 600" aria-hidden="true" style="position: absolute; left: -13%; top: -6%; width: 126%; height: auto"><circle cx="300" cy="300" r="282" fill="none" stroke="#e9b8a6" stroke-width="26" stroke-dasharray="1.2 20.95"></circle></svg>
 <div style="position: absolute; inset: 0; box-sizing: border-box; padding: 12px; border: 1px solid #e9b8a6; border-radius: 999px 999px 0 0">
 <div style="position: relative; width: 100%; height: 100%; border-radius: 999px 999px 0 0; overflow: hidden; background: #0d0607">
-<video src="/images/nightout/hero-heels.mp4" poster="/images/nightout/hero-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Rezi tančí na podpatcích" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; filter: brightness(0.6) contrast(1.4)"></video>
+<video id="hero-video" src="/images/nightout/hero-heels.mp4" poster="/images/nightout/hero-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Rezi tančí na podpatcích" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; filter: brightness(0.6) contrast(1.4)"></video>
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(107,15,26,0.55) 0%, rgba(107,15,26,0.25) 45%, rgba(13,6,7,0.85) 100%)"></div>
 <svg viewBox="0 0 60 60" aria-hidden="true" style="position: absolute; left: 50%; top: 7%; width: 44px; margin-left: -22px; transform: scaleX(-1)"><path d="M38 4A27 27 0 1 0 56 34A21 21 0 1 1 38 4Z" fill="#e9b8a6"></path></svg>
+<button type="button" id="hero-play" hidden aria-label="Přehrát video" style="position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; padding: 0; border: 1px solid #e9b8a6; border-radius: 50%; background: rgba(13,6,7,.6); cursor: pointer"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" style="display: block; margin: 0 auto; transform: translateX(2px)"><path d="M6 4l14 8-14 8Z" fill="#e9b8a6"/></svg></button>
 </div>
 </div>
 <img width="683" height="490" src="/images/nightout/heel-burgundy.webp" alt="" style="position: absolute; left: -42%; bottom: -9%; width: 78%; height: auto">
@@ -288,6 +289,18 @@ send(ef,'205585971444450991',d,'Mám to. Brzy se ti ozvu, <em style="color:#6b0f
 var bf=document.getElementById('boudoir-form');
 if(bf){bf.addEventListener('submit',function(e){e.preventDefault();var v=bf.querySelector('input').value;
 send(bf,'205585970881365418',{email:v,site_language:'cs'},'Jsi na guest listu. <em style="color:#e9b8a6">Uvidíme se uvnitř.</em>',function(){return 'mailto:rezitarot@gmail.com?subject='+encodeURIComponent('The Boudoir – chci dovnitř první')+'&body='+encodeURIComponent('Ahoj Rezi, chci do The Boudoir mezi prvními. Můj e-mail: '+v);});});}
+})();
+</script>
+<script>
+(function(){
+var v=document.getElementById('hero-video'),b=document.getElementById('hero-play');if(!v||!b)return;
+v.muted=true;v.defaultMuted=true;
+function go(){var p=v.play();if(p&&p.catch)p.catch(function(){b.hidden=false;});}
+v.addEventListener('playing',function(){b.hidden=true;});
+b.addEventListener('click',go);
+['touchend','click','keydown'].forEach(function(e){document.addEventListener(e,function(){if(v.paused)go();},{once:true,passive:true});});
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&v.paused)go();});
+go();
 })();
 </script>
 </body>
