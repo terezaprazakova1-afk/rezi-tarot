@@ -168,9 +168,50 @@ PAGES = [
         kicker="Začni", title="Nech karty <em>mluvit.</em>",
         text="Napiš mi na WhatsApp: online, nebo u mého stolu v Praze, česky i anglicky. Karty vyberu podle toho, co tvoje otázka potřebuje.",
         primary=("Chci výklad", WA["cs_mariasky"]), secondary=("Celé menu výkladů", "/cs/vyklad-karet-online/#readings"))),
+    # journal articles
+    dict(out="cs/zapisnik/kolik-stoji-kartarka-na-firemni-akci/index.html", lang="cs", nav="journal", frag="cs/journal-cost.html", cta=dict(
+        title="Pověz mi o <em>svém eventu.</em>",
+        text="Pošli mi datum, místo a svoji představu a hned ti řeknu, jestli mám volno.",
+        primary=("Chci Rezi na event", MAIL_EVENT["cs"]), secondary=("Rychle přes WhatsApp", WA["cs_event"]))),
+    dict(out="cs/zapisnik/tarot-na-svatbe/index.html", lang="cs", nav="journal", frag="cs/journal-wedding.html", cta=dict(
+        title="Pověz mi o <em>svém eventu.</em>",
+        text="Pošli mi datum, místo a svoji představu a hned ti řeknu, jestli mám volno.",
+        primary=("Chci Rezi na event", MAIL_EVENT["cs"]), secondary=("Rychle přes WhatsApp", WA["cs_event"]))),
+    dict(out="cs/zapisnik/prvni-vyklad-karet/index.html", lang="cs", nav="journal", frag="cs/journal-first-reading.html", cta=dict(
+        title="Karty už <em>čekají.</em>",
+        text="Vyber si výklad, nebo mi napiš, co se děje.",
+        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/vyklad-karet-online/#readings"))),
+    dict(out="cs/zapisnik/ruzovy-ritual-sebelasky/index.html", lang="cs", nav="journal", frag="cs/journal-rose-ritual.html", cta=dict(
+        title="Karty už <em>čekají.</em>",
+        text="Vyber si výklad, nebo mi napiš, co se děje.",
+        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/vyklad-karet-online/#readings"))),
+    dict(out="cs/zapisnik/5-bylinek-pro-moderni-mysticku/index.html", lang="cs", nav="journal", frag="cs/journal-five-herbs.html", cta=dict(
+        title="Karty už <em>čekají.</em>",
+        text="Vyber si výklad, nebo mi napiš, co se děje.",
+        primary=("Napiš mi na WhatsApp", WA["cs"]), secondary=("Vyber si výklad", "/cs/vyklad-karet-online/#readings"))),
+    dict(out="journal/tarot-reader-corporate-event-cost/index.html", lang="en", nav="journal", frag="en/journal-cost.html", cta=dict(
+        title="Tell me about <em>your event.</em>",
+        text="Send me the date, the place and your ideas, and I’ll tell you straight if I’m free.",
+        primary=("Book Rezi for your event", MAIL_EVENT["en"]), secondary=("Quick question? WhatsApp", WA["en_event"]))),
+    dict(out="journal/tarot-reader-at-a-wedding/index.html", lang="en", nav="journal", frag="en/journal-wedding.html", cta=dict(
+        title="Tell me about <em>your event.</em>",
+        text="Send me the date, the place and your ideas, and I’ll tell you straight if I’m free.",
+        primary=("Book Rezi for your event", MAIL_EVENT["en"]), secondary=("Quick question? WhatsApp", WA["en_event"]))),
+    dict(out="journal/first-tarot-reading-prague/index.html", lang="en", nav="journal", frag="en/journal-first-reading.html", cta=dict(
+        title="Your cards are <em>waiting.</em>",
+        text="Pick a reading, or tell me what’s going on.",
+        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
+    dict(out="journal/friday-rose-ritual/index.html", lang="en", nav="journal", frag="en/journal-rose-ritual.html", cta=dict(
+        title="Your cards are <em>waiting.</em>",
+        text="Pick a reading, or tell me what’s going on.",
+        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
+    dict(out="journal/five-herbs-modern-mystic/index.html", lang="en", nav="journal", frag="en/journal-five-herbs.html", cta=dict(
+        title="Your cards are <em>waiting.</em>",
+        text="Pick a reading, or tell me what’s going on.",
+        primary=("Book via WhatsApp", WA["en"]), secondary=("See every reading", "/online-tarot-reading/#readings"))),
 ]
 
-NIGHTOUT_CSS = '<link rel="stylesheet" href="/assets/nightout.css?v=2">'
+NIGHTOUT_CSS = '<link rel="stylesheet" href="/assets/nightout.css?v=3">'
 
 
 # ---------------------------------------------------------------- helpers

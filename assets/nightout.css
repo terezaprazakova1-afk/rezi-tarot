@@ -411,3 +411,11 @@ main .n-hero .n-pill--lg:hover,.n-body main .n-hero a.n-pill--lg:hover{backgroun
 }
 @media (prefers-reduced-motion:reduce){.n-hero__media::before,.n-final::before{animation:none}}
 #main{overflow-x:clip}
+
+/* journal articles on their own pages */
+.n-article__body h2{margin:2em 0 .6em;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,38px);line-height:1.12;color:var(--fg)}
+.n-article__body ul{margin:0 0 1.4em;padding-left:1.2em;font-size:18px;line-height:1.75;color:var(--body)}
+.n-article__body li{margin-bottom:.45em}.n-article__body li::marker{color:var(--accent)}
+.n-article__body .n-defs{margin:0 0 1.6em}.n-article__body .n-defs>div{padding:20px 0}
+.n-article__body .n-faq p{font-size:17px;margin:0 0 24px}
+.n-meta a{color:var(--accent)}
