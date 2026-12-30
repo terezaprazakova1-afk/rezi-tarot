@@ -32,12 +32,12 @@ INSTAGRAM = "https://instagram.com/psychicreziprague"
 WA = {
     "en": "https://wa.me/420737079739?text=Hi%20Rezi%21%20I%27d%20like%20to%20book%20a%20tarot%20reading%20with%20you.%20When%20are%20you%20available%3F",
     "en_online": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20I%27d%20like%20an%20online%20video%20reading",
-    "en_tete": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20I%27d%20like%20a%20T%C3%AAte-%C3%A0-T%C3%AAte",
+    "en_tete": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20I%27d%20like%20an%20in-person%20tarot%20reading%20in%20Prague.%20My%20dates%3A%20",
     "en_ritual": "https://wa.me/420737079739?text=Hi%20Rezi%21%20I%27d%20like%20to%20book%20a%20tarot%20ritual.%20When%20are%20you%20available%3F",
     "cs": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20v%C3%BDklad",
     "en_cards": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20I%27d%20love%20a%20reading",
     "cs_mariasky": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20v%C3%BDklad",
-    "cs_tete": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20T%C3%AAte-%C3%A0-t%C3%AAte",
+    "cs_tete": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20osobn%C3%AD%20v%C3%BDklad%20karet%20v%20Praze.%20Hod%C3%AD%20se%20mi%3A%20",
     "cs_ritual": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chci%20tarotov%C3%BD%20ritu%C3%A1l",
     "en_event": "https://wa.me/420737079739?text=Hi%20Rezi%2C%20we%27d%20love%20you%20at%20our%20event.%20Date%3A%20",
     "cs_event": "https://wa.me/420737079739?text=Ahoj%20Rezi%2C%20chceme%20t%C4%9B%20na%20event.%20Datum%3A%20",
@@ -58,7 +58,7 @@ NAV = {
     ],
     "cs": [
         ("readings", "Online", "/cs/vyklad-karet-online/"),
-        ("tete", "Seance v Praze", "/cs/vyklad-karet-praha/"),
+        ("tete", "Osobně v Praze", "/cs/vyklad-karet-praha/"),
         ("events", "Eventy", "/cs/vestkyne-na-akce/"),
         ("boudoir", "Budoár", "/cs/budoar/"),
         ("about", "O mně", "/cs/o-mne/"),
@@ -76,7 +76,7 @@ FOOTER_NAV = {
     ],
     "cs": [
         ("readings", "Výklad online", "/cs/vyklad-karet-online/"),
-        ("tete", "Výklad v Praze", "/cs/vyklad-karet-praha/"),
+        ("tete", "Osobní výklad karet v Praze", "/cs/vyklad-karet-praha/"),
         ("fortune", "Vědma a mariášky", "/cs/vedma-praha/"),
         ("events", "Eventy", "/cs/vestkyne-na-akce/"),
         ("boudoir", "Budoár", "/cs/budoar/"),
@@ -115,7 +115,7 @@ PAGES = [
     dict(out="tarot-reading-prague/index.html", lang="en", nav="tete", frag="en/prague.html", cta=dict(
         kicker="Lunchtime or evening, a few spots a month", title="Pull up <em>a chair.</em>",
         text="Send me your Prague dates on WhatsApp and I’ll confirm personally. English or Czech, tarot or oracle, your questions or none at all.",
-        primary=("Book a Tête-à-Tête", WA["en_tete"]), secondary=("Or read online", "/online-tarot-reading/"))),
+        primary=("Book an in-person reading", WA["en_tete"]), secondary=("Or read online", "/online-tarot-reading/"))),
     dict(out="events/index.html", lang="en", nav="events", frag="en/events.html", cta=dict(
         kicker="Your move", title="Tell me about <em>your night.</em>",
         text="Email or WhatsApp, whichever is quicker for you. Send me the date, the place and the vibe, and I’ll tell you straight what’s free.",
@@ -135,7 +135,7 @@ PAGES = [
     dict(out="cs/vyklad-karet-praha/index.html", lang="cs", nav="tete", frag="cs/praha.html", cta=dict(
         kicker="Přes oběd i večer, jen pár termínů", title="Přisedni si <em>ke stolu.</em>",
         text="Napiš mi na WhatsApp, kdy se ti to hodí, a termín ti potvrdím osobně. Česky, nebo anglicky. Tarot, nebo orákulum.",
-        primary=("Chci tête-à-tête", WA["cs_tete"]), secondary=("Radši online", "/cs/vyklad-karet-online/"))),
+        primary=("Objednat osobní výklad", WA["cs_tete"]), secondary=("Radši online", "/cs/vyklad-karet-online/"))),
     dict(out="cs/vestkyne-na-akce/index.html", lang="cs", nav="events", frag="cs/akce.html", cta=dict(
         kicker="Začni", title="Pověz mi o <em>svém eventu.</em>",
         text="Pošli mi datum, místo a svoji představu a hned ti řeknu, jestli mám volno.",

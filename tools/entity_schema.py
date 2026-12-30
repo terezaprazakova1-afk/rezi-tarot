@@ -68,22 +68,22 @@ CORE = {
 }
 
 DESCRIPTION = {
-    "en": "Tarot, in heels. Rezi reads tarot and oracle cards in Prague since 2005: online readings from €12 (private video readings €40), a Tête-à-Tête at café Alchymist, and the reading table for your event. English and Czech.",
-    "cs": "Tarot v heels. Rezi vykládá tarot a orákulum v Praze od roku 2005: výklady online od 290 Kč (soukromé video 990 Kč), tête-à-tête v kavárně Alchymist a stůl s kartami na tvůj event. Česky i anglicky.",
+    "en": "Tarot, in heels. Rezi reads tarot and oracle cards in Prague since 2005: online readings from €12 (private video readings €40), in-person readings at café Alchymist, and the reading table for your event. English and Czech.",
+    "cs": "Tarot v heels. Rezi vykládá tarot a orákulum v Praze od roku 2005: výklady online od 290 Kč (soukromé video 990 Kč), osobní výklad karet v kavárně Alchymist a stůl s kartami na tvůj event. Česky i anglicky.",
 }
 
 PERSON = {
     "en": {
         "name": "Rezi",
         "jobTitle": "Tarot Reader & Psychic",
-        "description": "Prague tarot and oracle reader since 2005. Tarot, in heels: private video readings, Tête-à-Tête sessions at café Alchymist and readings for events, in English and Czech. Works with tarot, oracle cards, runes and an old Slavic method of divination she came across by chance.",
+        "description": "Prague tarot and oracle reader since 2005. Tarot, in heels: private video readings, in-person readings at café Alchymist and readings for events, in English and Czech. Works with tarot, oracle cards, runes and an old Slavic method of divination she came across by chance.",
         "url": SITE + "about/",
         "knowsAbout": ["Tarot", "Cartomancy", "Oracle cards", "Runes", "Slavic divination", "Rituals", "Psychic readings"],
     },
     "cs": {
         "name": "Rezi",
         "jobTitle": "Kartářka a věštkyně",
-        "description": "Rezi je pražská kartářka, která vykládá tarot a orákulum od roku 2005. Online video výklady, tête-à-tête v Praze a eventy, česky i anglicky. Pracuje také se starou slovanskou věšteckou metodou, ke které se dostala náhodou.",
+        "description": "Rezi je pražská kartářka, která vykládá tarot a orákulum od roku 2005. Online video výklady, osobní výklady karet v Praze a eventy, česky i anglicky. Pracuje také se starou slovanskou věšteckou metodou, ke které se dostala náhodou.",
         "url": SITE + "cs/o-mne/",
         "knowsAbout": ["Tarot", "Kartomancie", "Orákula", "Runy", "Slovanské věštění", "Rituály", "Věštění"],
     },
@@ -102,7 +102,7 @@ OFFERS = {
         ("Private video reading (Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter)",
          "A private ~30-minute video reading made for you, cards on camera, sent as an unlisted YouTube link, usually within 10 days. English or Czech.", 990, 40, "online-tarot-reading/", False),
         ("Your 2027 Era", "Your 2027 month by month on private video. Videos go out towards the end of the year; Era readings run until Valentine’s Day.", 1490, 60, "online-tarot-reading/", False),
-        ("Tête-à-Tête: private tarot reading in Prague, 60 minutes", "Face to face at café Alchymist, Holešovice, Prague. Tarot or oracle, English or Czech.", 1800, 75, "tarot-reading-prague/", False),
+        ("In-person tarot reading in Prague, 60 minutes", "Face to face at café Alchymist, Holešovice, Prague. Tarot or oracle, English or Czech.", 1800, 75, "tarot-reading-prague/", False),
         ("Tarot reader for events", "Brand launches, corporate parties, influencer events and weddings. Booked by the hour, English or Czech.", 2000, 80, "events/", True),
     ],
     "cs": [
@@ -110,7 +110,7 @@ OFFERS = {
         ("Soukromý video výklad (Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter)",
          "Soukromé cca 30minutové video jen pro tebe, karty na kameře, jako neveřejný odkaz na YouTube, obvykle do 10 dní. Česky, nebo anglicky.", 990, 40, "cs/vyklad-karet-online/", False),
         ("Your 2027 Era", "Tvůj rok 2027 měsíc po měsíci na soukromém videu. Videa posílám ke konci roku, Era výklady dělám do Valentýna.", 1490, 60, "cs/vyklad-karet-online/", False),
-        ("Tête-à-tête: osobní výklad karet v Praze, 60 minut", "Tváří v tvář v kavárně Alchymist v Holešovicích. Tarot, nebo orákulum, česky i anglicky.", 1800, 75, "cs/vyklad-karet-praha/", False),
+        ("Osobní výklad karet v Praze, 60 minut", "Tváří v tvář v kavárně Alchymist v Holešovicích. Tarot, nebo orákulum, česky i anglicky.", 1800, 75, "cs/vyklad-karet-praha/", False),
         ("Kartářka a věštkyně na akce", "Launche značek, firemní večírky, influencer eventy a svatby. Na hodiny, česky i anglicky.", 2000, 80, "cs/vestkyne-na-akce/", True),
     ],
 }
