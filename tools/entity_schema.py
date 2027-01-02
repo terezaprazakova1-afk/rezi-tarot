@@ -62,14 +62,14 @@ CORE = {
     "knowsAbout": ["Tarot reading", "Oracle cards", "Cartomancy", "Runes",
                    "Tarot readings for events", "Tarot rituals",
                    "Fortune telling", "Mariášky (Czech playing-card cartomancy)"],
-    "priceRange": "290–2000 CZK",
+    "priceRange": "990–2000 CZK",
     "currenciesAccepted": "CZK, EUR",
     "paymentAccepted": "QR code bank transfer, PayPal",
 }
 
 DESCRIPTION = {
-    "en": "Tarot, in heels. Rezi reads tarot and oracle cards in Prague since 2005: online readings from €12 (private video readings €40), in-person readings at café Alchymist, and the reading table for your event. English and Czech.",
-    "cs": "Tarot v heels. Rezi vykládá tarot a orákulum v Praze od roku 2005: výklady online od 290 Kč (soukromé video 990 Kč), osobní výklad karet v kavárně Alchymist a stůl s kartami na tvůj event. Česky i anglicky.",
+    "en": "Tarot, in heels. Rezi reads tarot and oracle cards in Prague since 2005: private online video readings €40, in-person readings at café Alchymist, and the reading table for your event. English and Czech.",
+    "cs": "Tarot v heels. Rezi vykládá tarot a orákulum v Praze od roku 2005: výklady online na soukromém videu za 990 Kč, osobní výklad karet v kavárně Alchymist a stůl s kartami na tvůj event. Česky i anglicky.",
 }
 
 PERSON = {
@@ -98,18 +98,14 @@ PERSON_SHARED = {
 # name, description, CZK, EUR, page, per-hour?
 OFFERS = {
     "en": [
-        ("Tsa Tsa Card", "One card and a voice note within 24 hours.", 290, 12, "online-tarot-reading/", False),
-        ("Private video reading (Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter)",
+        ("Private video reading (Love & relationships, Work & money, Your questions)",
          "A private ~30-minute video reading made for you, cards on camera, sent as an unlisted YouTube link, usually within 10 days. English or Czech.", 990, 40, "online-tarot-reading/", False),
-        ("Your 2027 Era", "Your 2027 month by month on private video. Videos go out towards the end of the year; Era readings run until Valentine’s Day.", 1490, 60, "online-tarot-reading/", False),
         ("In-person tarot reading in Prague, 60 minutes", "Face to face at café Alchymist, Holešovice, Prague. Tarot or oracle, English or Czech.", 1800, 75, "tarot-reading-prague/", False),
         ("Tarot reader for events", "Brand launches, corporate parties, influencer events and weddings. Booked by the hour, English or Czech.", 2000, 80, "events/", True),
     ],
     "cs": [
-        ("Tsa Tsa Card", "Jedna karta a hlasovka do 24 hodin.", 290, 12, "cs/vyklad-karet-online/", False),
-        ("Soukromý video výklad (Spill the Tea, Red Flag or Green Light?, Temple Oracle, Boss Moves, Stay or Sashay?, No Filter)",
+        ("Soukromý video výklad (Láska a vztahy, Práce a peníze, Tvoje otázky)",
          "Soukromé cca 30minutové video jen pro tebe, karty na kameře, jako neveřejný odkaz na YouTube, obvykle do 10 dní. Česky, nebo anglicky.", 990, 40, "cs/vyklad-karet-online/", False),
-        ("Your 2027 Era", "Tvůj rok 2027 měsíc po měsíci na soukromém videu. Videa posílám ke konci roku, Era výklady dělám do Valentýna.", 1490, 60, "cs/vyklad-karet-online/", False),
         ("Osobní výklad karet v Praze, 60 minut", "Tváří v tvář v kavárně Alchymist v Holešovicích. Tarot, nebo orákulum, česky i anglicky.", 1800, 75, "cs/vyklad-karet-praha/", False),
         ("Kartářka a věštkyně na akce", "Launche značek, firemní večírky, influencer eventy a svatby. Na hodiny, česky i anglicky.", 2000, 80, "cs/vestkyne-na-akce/", True),
     ],
